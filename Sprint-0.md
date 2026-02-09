@@ -20,7 +20,7 @@
 
 
 
-# Section 3: User Story Mapping & Backlog
+# Section 3: User Story Mapping and Backlog
 
 ### Story Mapping 
 
@@ -34,9 +34,9 @@
 
 ### Domain
 
-### 
+### Component Description
 
-###
+### Component Diagram 
 
-# Section 5:
+# Section 5: Mockup
  
