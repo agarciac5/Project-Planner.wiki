@@ -1,22 +1,98 @@
 # Section 1: Project Overwiew
 
-### Problem Description
+### Problem Description and its software solution
+At the Uniminuto, academic planning involves multiple academic programs, study plans,courses, teachers and student groups. The current scheduling process requires a significant effort and coordination, which increases the risk of schedule conflicts, inefficient teachers assignment and limited visibility of academic information for students.
+The proposed solution is an academic scheduling web system designed to support the academic planning needs of the Uniminuto. The system automatically generates schedules integrating study plans, courses, teachers, and time limiters.
 
 ### Development Team
 
 ### Target Audience
+<img width="1536" height="1024" alt="b2e187cb-34c3-4148-ab20-de02fd2bdc98" src="https://github.com/user-attachments/assets/ab9e1a20-6f70-456a-989a-1e65e8cb2d4a" />
 
 ### Interaction Process
+* Students: Register / Login, Watch/verify study plan, Look for a semester, Choose Courses .
+* Teachers: Watch schedule, Watch students, classroom 
+* Administrative Staff: Consult courses (initial-final date, number of students, teacher, classroom, etc.) 
+* Academic Directors (Super Admin): Assign/create courses and manage teachers, also manage time tables
+
 
 ### Glossary
+Academic scheduling: it’s the process of assigning courses, teachers and academic resources to academic programs following institutional rules and requirements.
+Study Plan: The structure that defines the courses, semester and credits required to complete an academic program.
+Course: An academic unit that is part of an academic plan and is delivered by an instructor.
+Schedule conflict: Situation in which two or more courses, teachers or academic groups are assigned to the same time slot.
+Circular Model: This means there are no prerequisites to select a course. For example, a student can take Calculus 3 without taking Calculus 1 first. The student is free to choose their courses.
 
+The only requirements are English proficiency and having 75% of the academic credits approved in order to do the professional internship.
 
 
 # Section 2: 
 
+
 ### Functional Requirements
+The technique was a brainstorming to collect requirements from ideas and questions that we have, all the work team participate in the activity through a video call with the product owner.
+
+* The system should allow the sign in and the user register 
+* The system should allow the creation and management of Uniminuto academic programs.
+* The system should allow defining study plans for each program.
+* The system should assign teachers to courses.
+* The system should generate schedules without conflicts.
+* The system should know the type of contract of teachers, like, half-time contract, full time, and others. It also should know the requirements of each one, like minimum and maximum hours of work and teaching allowed.
+* The system should know when a teacher can't be assigned to an academic program by maximum hours allowed by his type of contract.
+* The system should know the extra activities or time that the teachers have to avoid conflicts of disponibility 
+* The system should filter and search the academic programs and subjects.
+* The system should have a management of different roles with its respective capacities and privileges.
+* The system should import an excel document (actual database) to use  the  information in it.
+* The system should take into account the quantity of credits and courses of the students to put academic restrictions.
+* The system should open a new course if there are 5 or more students in the queue.
+* The system should assign an unique ID to the courses.
+* The system should, depending on the user, show an interface of schedule with the necessary information for each user.
 
 ### Competitor Analysis
+Internal Academic Management System – Universidad de Antioquia (UdeA)
+
+Company:
+Developed and managed internally by Universidad de Antioquia (UdeA).
+
+Cost:
+Internal institutional system
+Not available as a commercial product
+No public pricing information
+
+Description:
+The University of Antioquia uses an internal academic management system that allows students and instructors to consult academic information such as courses, schedules, and instructor assignments. Academic scheduling is mainly managed by administrative staff.
+
+Difference compared to our proposed solution:
+The UdeA system is designed specifically for its own institutional needs and does not focus on automated scheduling.
+The proposed solution focuses on automatic schedule generation, conflict prevention, and flexibility, allowing it to be adapted to different universities such as UNIMINUTO, regardless of the number of academic programs.
+
+EPIK Eafit:
+Developed internally by EAFIT University.
+
+Cost:
+Not a commercial product.
+Restricted to internal institutional use.
+No public pricing or license available.
+
+Description:
+EPIK is an internal academic and administrative platform used by EAFIT. It includes academic scheduling, instructor assignment, and schedule consultation for students and instructors.
+
+Difference compared to our proposed solution:
+Unlike EPIK, which is a closed system designed only for one university, our solution is generic and configurable, allowing it to be adapted to other institutions such as UNIMINUTO.
+
+Moodle (with scheduling plugins):
+Company
+Moodle Pty Ltd. (open-source platform with external service providers).
+
+Cost:
+The core software is free (open source).
+Additional costs may apply for hosting, support, customization, and plugins.
+
+Description:
+Moodle is a widely used Learning Management System (LMS). Through plugins or extensions, it allows basic scheduling features such as course calendars and schedule visualization for students and instructors.
+
+Difference compared to our proposed solution;
+The proposed solution focuses only on academic scheduling automation, while Moodle is a general LMS. Our system prioritizes automatic assignment of courses and instructors without schedule conflicts, which is not Moodle’s main feature.
 
 
 
@@ -31,6 +107,42 @@
 # Section 4: Architecture Design 
 
 ### Non-Fuctional Requirements
+
+Performance
+The system shall generate academic schedules in a maximum time of 5 seconds under normal load conditions.
+The system shall support at least 500 concurrent users without noticeable performance degradation.
+Schedule queries performed by students shall have a response time of no more than 2 seconds.
+
+Availability and Reliability
+The system shall maintain an availability of at least 99% during active academic periods.
+The system shall ensure data persistence in the event of unexpected failures.
+The system shall allow data recovery in case of system failures.
+
+Security
+The system shall implement authentication and role-based authorization for students, professors, and administrators.
+The system shall ensure the confidentiality of personal data through encryption mechanisms.
+The system shall be protected against common security attacks such as SQL injection, XSS, and CSRF.
+The system shall log critical user actions for auditing purposes.
+
+Usability
+The system shall provide an intuitive and user-friendly web interface accessible to users with basic computer skills.
+The system shall allow students to clearly and organizedly view their academic schedules.
+The system shall be accessible through the most commonly used web browsers.
+The system shall display clear and informative messages when schedule conflicts or errors occur.
+
+Scalability
+The system shall support the addition of new academic programs without affecting existing functionality.
+The system shall handle growth in the number of students, professors, and courses.
+
+Maintainability
+The system shall be developed following recognized coding and documentation standards.
+The system shall allow updates to scheduling and assignment rules without requiring system redesign.
+The system shall facilitate error correction and functional enhancements.
+
+Portability and Compatibility
+The system shall be accessible from desktop computers, tablets, and mobile devices.
+The system shall operate correctly on modern operating systems.
+The system shall be compatible with widely used relational database management systems.
 
 ### Domain
 
