@@ -335,3 +335,6 @@ The Web UI does not interact directly with internal logic. Instead, it consumes 
 (https://drive.google.com/file/d/1FgXBeZxSt9qMfwWqmDmcV7P4OYicVSFs/view?usp=sharing)
 # Section 5: Mockup
  
+<img width="1253" height="654" alt="image" src="https://github.com/user-attachments/assets/db290aac-d737-4ddc-9d4a-c818edac471b" />
+<img width="1254" height="666" alt="image" src="https://github.com/user-attachments/assets/7db14e36-12d4-4ac3-8156-1b69350c7980" />
+<img width="1271" height="656" alt="image" src="https://github.com/user-attachments/assets/e10a46ac-e915-4be4-91b4-ee904c85502d" />
