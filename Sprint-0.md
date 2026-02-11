@@ -106,43 +106,66 @@ The proposed solution focuses only on academic scheduling automation, while Mood
 
 # Section 4: Architecture Design 
 
-### Non-Fuctional Requirements
+### Non Functional Requirements:
 
-Performance
+### Performance
+
 The system shall generate academic schedules in a maximum time of 5 seconds under normal load conditions.
-The system shall support at least 500 concurrent users without noticeable performance degradation.
+
+The system shall support at least 100 ~ 200 concurrent users without noticeable performance degradation.
+
 Schedule queries performed by students shall have a response time of no more than 2 seconds.
 
-Availability and Reliability
-The system shall maintain an availability of at least 99% during active academic periods.
+### Availability and Reliability
+
+The system shall maintain an availability of at least 90% ~ 95% during active academic periods.
+
 The system shall ensure data persistence in the event of unexpected failures.
+
 The system shall allow data recovery in case of system failures.
 
-Security
+### Security
+
 The system shall implement authentication and role-based authorization for students, professors, and administrators.
+
 The system shall ensure the confidentiality of personal data through encryption mechanisms.
+
 The system shall be protected against common security attacks such as SQL injection, XSS, and CSRF.
+
 The system shall log critical user actions for auditing purposes.
 
-Usability
-The system shall provide an intuitive and user-friendly web interface accessible to users with basic computer skills.
+### Usability
+
+The system shall provide a guided web interface.
+
 The system shall allow students to clearly and organizedly view their academic schedules.
+
 The system shall be accessible through the most commonly used web browsers.
+
 The system shall display clear and informative messages when schedule conflicts or errors occur.
 
-Scalability
+### Scalability
+
 The system shall support the addition of new academic programs without affecting existing functionality.
+
 The system shall handle growth in the number of students, professors, and courses.
 
-Maintainability
+### Maintainability
+
 The system shall be developed following recognized coding and documentation standards.
+
 The system shall allow updates to scheduling and assignment rules without requiring system redesign.
+
 The system shall facilitate error correction and functional enhancements.
 
-Portability and Compatibility
-The system shall be accessible from desktop computers, tablets, and mobile devices.
+### Portability and Compatibility
+
+The system shall be accessible from desktop computers.
+
 The system shall operate correctly on modern operating systems.
+
 The system shall be compatible with widely used relational database management systems.
+
 
 ### Domain
 
