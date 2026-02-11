@@ -204,13 +204,11 @@ The system shall operate correctly on modern operating systems.
 The system shall be compatible with widely used relational database management systems.
 
 ### Scope
-Project Scope 
-
 The MVP of PROJECT PLANNER is a web-based academic planning system for UNIMINUTO focused on delivering the minimum value cycle of the solution:
 
 (a) Load and manage essential academic information → (b) automatically generate conflict-free schedules → (c) visualize schedules according to user role.
 
-The MVP includes:
+**The MVP includes:**
 
 * User registration, login, and role-based access (students, teachers, administrative staff, Academic Director as super admin).
 
@@ -222,23 +220,21 @@ The MVP includes:
 
 * Academic load restrictions for students based on credits and course limits.
 
-Automatic opening of new course groups when five or more students are in the waiting queue.
+* Automatic opening of new course groups when five or more students are in the waiting queue.
 
-Role-based schedule visualization.
+* Role-based schedule visualization.
 
-Initial system population through Excel data import from the current institutional base.
+* Initial system population through Excel data import from the current institutional base.
 
-Out of Scope for the MVP
+**Out of Scope for the MVP**
 
-The following features are not part of the MVP:
+* Integration with external institutional systems (beyond Excel import).
 
-Integration with external institutional systems (beyond Excel import).
+* Advanced reports, analytics, or BI dashboards.
 
-Advanced reports, analytics, or BI dashboards.
+* Advanced optimization of the scheduling algorithm beyond conflict prevention.
 
-Advanced optimization of the scheduling algorithm beyond conflict prevention.
-
-LMS features, financial modules, evaluations, or academic grading systems.
+* LMS features, financial modules, evaluations, or academic grading systems.
 
 ### Domain
 
