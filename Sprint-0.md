@@ -130,9 +130,17 @@ For more information go to https://github.com/agarciac5/Project-Planner/issues a
 | US 3: Create Academic Program     | High     | 5      |
 | US 4: Define Study Plan           | High     | 8      |
 | US 5: Create Course               | High     | 5      |
-| US 21: Import Data from Excel     | High     | 8      |
-| US 22: Manage Classrooms          | Medium   | 5      |
-| US 23: Configure Semester Periods | High     | 3      |
+| US 16: Import Data from Excel     | High     | 8      |
+| US 17: Manage Classrooms          | Medium   | 5      |
+| US 18: Configure Semester Periods | High     | 3      |
+
+- Sprint 1 Deliverables:
+
+Directors can create programs and study plans
+Directors can create courses
+Directors can import existing data from Excel
+Classrooms and semesters can be configured
+Basic, but functional dashboard
 
 
 # Section 4: Architecture Design 
