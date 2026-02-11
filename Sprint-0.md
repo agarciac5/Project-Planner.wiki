@@ -98,11 +98,22 @@ The proposed solution focuses only on academic scheduling automation, while Mood
 
 # Section 3: User Story Mapping and Backlog
 
-### Story Mapping 
+### Story Mapping + Visioning
+
+
 
 ### Backlog
 
+https://github.com/users/agarciac5/projects/3
+
 ### Sprint 1 Planning
+
+- To do:
+
+
+For more information go to https://github.com/agarciac5/Project-Planner/issues and filter by sprint or assignee
+
+- Effort estimation: 
 
 # Section 4: Architecture Design 
 
