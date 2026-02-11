@@ -112,11 +112,11 @@ https://github.com/users/agarciac5/projects/3
 
 Key Deliverables Across All Users:
 
-Authentication system (registration, login, roles)
-Academic structure (programs, study plans, courses)
-Data migration from Excel
-Basic configuration (semesters, classrooms)
-Initial dashboards for all user types
+1. Authentication system (registration, login, roles)
+2. Academic structure (programs, study plans, courses)
+3. Data migration from Excel
+4. Basic configuration (semesters, classrooms)
+5. Initial dashboards for all user types
 
 For more information go to https://github.com/agarciac5/Project-Planner/issues and filter by sprint or assignee
 
@@ -134,11 +134,11 @@ For more information go to https://github.com/agarciac5/Project-Planner/issues a
 
 - Sprint 1 Deliverables:
 
-Directors can create programs and study plans
-Directors can create courses
-Directors can import existing data from Excel
-Classrooms and semesters can be configured
-Basic, but functional dashboard
+1. Directors can create programs and study plans
+2. Directors can create courses
+3. Directors can import existing data from Excel
+4. Classrooms and semesters can be configured
+5. Basic, but functional dashboard
 
 
 # Section 4: Architecture Design 
