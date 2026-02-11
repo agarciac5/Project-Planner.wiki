@@ -10,10 +10,10 @@ The proposed solution is an academic scheduling web system designed to support t
 <img width="1536" height="1024" alt="b2e187cb-34c3-4148-ab20-de02fd2bdc98" src="https://github.com/user-attachments/assets/ab9e1a20-6f70-456a-989a-1e65e8cb2d4a" />
 
 ### Interaction Process
-* Students: Register / Login, Watch/verify study plan, Look for a semester, Choose Courses .
-* Teachers: Watch schedule, Watch students, classroom 
+* Students: Register / Login, Watch/verify study plan, Look for a semester, Choose Courses and complete enrollment.
+* Teachers: Watch schedule, Watch students, classroom and if needed watch list of students. 
 * Administrative Staff: Consult courses (initial-final date, number of students, teacher, classroom, etc.) 
-* Academic Directors (Super Admin): Assign/create courses and manage teachers, also manage time tables
+* Academic Directors (Super Admin): Assign/create courses and manage teachers, also manage time tables.
 
 
 ### Glossary
