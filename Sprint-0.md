@@ -110,10 +110,30 @@ https://github.com/users/agarciac5/projects/3
 
 - To do:
 
+Sprint 1 Focus: Foundation & Data Setup
+
+Key Deliverables Across All Users:
+
+Authentication system (registration, login, roles)
+Academic structure (programs, study plans, courses)
+Data migration from Excel
+Basic configuration (semesters, classrooms)
+Initial dashboards for all user types
 
 For more information go to https://github.com/agarciac5/Project-Planner/issues and filter by sprint or assignee
 
 - Effort estimation: 
+
+| User Story                         | Priority | Effort |
+|-----------------------------------|----------|--------|
+| US 2: User Login                  | Medium   | 3      |
+| US 3: Create Academic Program     | High     | 5      |
+| US 4: Define Study Plan           | High     | 8      |
+| US 5: Create Course               | High     | 5      |
+| US 21: Import Data from Excel     | High     | 8      |
+| US 22: Manage Classrooms          | Medium   | 5      |
+| US 23: Configure Semester Periods | High     | 3      |
+
 
 # Section 4: Architecture Design 
 
