@@ -237,8 +237,97 @@ The MVP of PROJECT PLANNER is a web-based academic planning system for UNIMINUTO
 * LMS features, financial modules, evaluations, or academic grading systems.
 
 ### Domain
+The domain of PROJECT PLANNER represents the academic planning environment of UNIMINUTO and the conceptual entities required to automatically generate conflict-free schedules.
+
+The system models the real academic world through the following main entities:
+
+* User: any person interacting with the system.
+* Role: defines permissions (student, teacher, administrative staff, academic director).
+* AcademicProgram: degree program offered by the institution.
+* StudyPlan (Pensum): structure of courses and academic rules under the Circular Model.
+* Course: academic unit with a unique identifier.
+* AcademicTerm: academic period (semester).
+* CourseGroup (Section): instance of a course offered in a term.
+* Teacher: instructor assigned to course groups.
+* TeacherContract: defines contract type and allowed working hours.
+* AvailabilityBlock: time blocks where a teacher is not available.
+* TimeSlot: time interval used for scheduling.
+* Schedule: result of valid assignments without conflicts.
+* Enrollment (Queue): student enrollment and waiting list that can trigger new group creation.
+* ImportJob: process that loads initial data from Excel.
+
+**Domain Relationships and Business Rules**
+
+These entities are related through academic business rules:
+
+* Programs contain study plans; study plans contain courses.
+* Courses may have multiple groups in a term.
+* Groups are assigned to teachers and time slots.
+* Teachers are restricted by contract hours and availability blocks.
+* Conflicts occur when incompatible resources share the same time slot.
+* Students enroll in groups, and queues larger than five students allow automatic group creation.
+* The schedule is the final coordination of all these elements without violating constraints.
+
+This domain model directly supports the automatic scheduling process defined in the project scope.
 
 ### Component Description
+
+The component architecture of PROJECT PLANNER is organized into four main functional blocks that separate responsibilities and reduce coupling between modules. Each block exposes services through well-defined interfaces, allowing the system to remain modular, scalable, and maintainable.
+
+The components are grouped as follows:
+
+* Access & Support
+* Academic Core
+* Teaching & Resources
+* Scheduling & Enrollment
+* Web UI (Portal) as the external interaction layer
+
+**Access & Support**
+
+This block contains transversal services used by the entire system.
+
+* Authentication: manages user login, authentication, and role-based authorization.
+* UserManagement: stores and manages user and role information.
+* ImportService: loads initial academic data from the institutional Excel file into the system.
+
+These services are required before any academic or scheduling operation can occur.
+
+**Academic Core**
+
+This block represents the fundamental academic structure of the institution.
+
+* AcademicProgram: manages the academic programs offered by the university.
+* StudyPlan (Pensum): defines the academic structure and rules of each program under the Circular Model.
+* CourseManagement: manages courses and their identifiers.
+* AcademicTerm: defines the academic periods (semesters).
+
+These components provide the academic information required for enrollment and schedule generation.
+
+**Teaching & Resources**
+
+This block models the real-world resources that create constraints in scheduling.
+
+* TeacherManagement: manages teacher information and assignments.
+* AvailabilityManagement: defines time blocks where teachers are not available.
+* ClassroomManagement: manages classrooms and their availability.
+* TimeSlotCatalog: defines the available time slots for scheduling.
+
+These resources are consumed by the scheduling engine to prevent conflicts.
+
+**Scheduling & Enrollment**
+
+This block contains the core logic of the system.
+
+* EnrollmentQueue: manages student enrollment and the waiting list. If five or more students are waiting, a new group can be created automatically.
+* SchedulingService: generates schedules by combining courses, teachers, classrooms, and time slots.
+* ConflictEngine: validates that no conflicts exist before confirming assignments.
+* SchedulePublication: allows schedules to be queried and displayed according to the user role.
+
+**Web UI (Portal)**
+
+This component represents the web interface used by students, teachers, administrative staff, and academic directors.
+
+The Web UI does not interact directly with internal logic. Instead, it consumes the services exposed by the system through interfaces such as authentication, enrollment, and schedule query, ensuring separation between presentation and business logic.
 
 ### Component Diagram 
 
