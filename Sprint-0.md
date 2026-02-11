@@ -108,9 +108,7 @@ https://github.com/users/agarciac5/projects/3
 
 ### Sprint 1 Planning
 
-- To do:
-
-Sprint 1 Focus: Foundation & Data Setup
+- Sprint 1 Focus: Foundation & Data Setup
 
 Key Deliverables Across All Users:
 
