@@ -100,7 +100,7 @@ The proposed solution focuses only on academic scheduling automation, while Mood
 
 ### Story Mapping + Visioning
 
-
+Link: https://1drv.ms/x/c/ce2fcad4ee4932f7/IQDFu98_Sy7TTad5cwTegjMuAcP8meVzNfg9vtAXzbtClUA?e=nZ38q6
 
 ### Backlog
 
