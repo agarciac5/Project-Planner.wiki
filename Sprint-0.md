@@ -330,6 +330,6 @@ This component represents the web interface used by students, teachers, administ
 The Web UI does not interact directly with internal logic. Instead, it consumes the services exposed by the system through interfaces such as authentication, enrollment, and schedule query, ensuring separation between presentation and business logic.
 
 ### Component Diagram 
-![alt](https://drive.google.com/file/d/1OjqaMUtO1VSng0V7OX1zx7sjiKTCqHHb/view?usp=sharing)
+!(https://drive.google.com/file/d/1OjqaMUtO1VSng0V7OX1zx7sjiKTCqHHb/view?usp=sharing)
 # Section 5: Mockup
  
