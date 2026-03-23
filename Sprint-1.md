@@ -1,1 +1,6 @@
 # Business Case
+Our project was created based on a need we identified at Uniminuto when organizing and planning academic schedules. Although it may seem simple at first, it is actually a complex process because many factors must be considered at the same time, such as academic programs, courses, study plans, teachers, groups, and different conditions that can affect how a schedule is built. Because of this, the planning process often becomes slow, confusing, and prone to conflicts or poor distribution of classes.
+
+From this situation, the idea emerged to develop a web application that helps improve this process within the university. Our goal is not only to have a system that shows schedules, but also a tool that helps organize all the information and, based on it, generate clearer, more organized, and more useful schedules for everyone involved.
+
+The main value of our proposal is that it does not focus only on displaying a finished schedule, but also on supporting its creation in a more efficient way. It considers real constraints of the academic environment and improves the visualization of information for students, teachers, and administrative staff. With this, we aim to improve organization, reduce conflicts, and make the entire process more practical, understandable, and comfortable for everyone.
