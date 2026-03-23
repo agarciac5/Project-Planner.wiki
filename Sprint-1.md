@@ -63,3 +63,208 @@ The system offers a tool that centralizes important information such as courses,
 Additionally, the application provides value to different users within the university. It is not only designed for students, but also supports teachers and administrative staff, as all of them are involved in academic organization and need a clearer and more efficient process.
 
 In short, our proposal aims to solve a real need at Uniminuto by offering a practical, clear, and easy-to-use tool that improves schedule organization and enhances the academic experience for everyone.
+
+***
+# Test Cases
+
+***
+
+
+##  HU 1: User Registration
+
+### TC-1: Valid registration
+
+Given that the user is on the registration form,
+when they enter a valid institutional email (@uniminuto.edu.co) and complete all required fields,
+then the system should successfully register the user.
+
+### TC-2: Invalid email
+
+Given that the user is on the registration form,
+when they attempt to register with a non-institutional email,
+then the system should display an error and prevent the registration.
+
+### TC-3: Role assignment
+
+Given that the user completes the registration process,
+when they select a role (student, teacher, or staff),
+then the system should assign the corresponding permissions based on the selected role.
+
+##  HU 2: User Login
+
+### TC-4: Successful login
+
+Given that the user is already registered,
+when they enter valid credentials,
+then the system should grant access and redirect them to their corresponding dashboard.
+
+### TC-5: Incorrect password
+
+Given that the user attempts to log in,
+when they enter an incorrect password,
+then the system should display an error message.
+
+##  HU 3: Create Academic Program
+
+### TC-6: Successful program creation
+
+Given that the academic director accesses the program module,
+when they create a program with all required fields,
+then the system should save the program successfully.
+
+### TC-7: Duplicate program code
+
+Given that a program with a specific code already exists,
+when the user attempts to create another program with the same code,
+then the system should reject the operation.
+
+### TC-8: Missing required fields
+
+Given that the user attempts to create a program,
+when required fields are left empty,
+then the system should display a validation error and not save the program.
+
+##  HU 4: Define Study Plan
+
+### TC-9: Course assignment
+
+Given that the academic director selects an existing program,
+when they assign courses to specific semesters,
+then the system should save the study plan correctly.
+
+### TC-10: Credits visualization
+
+Given that a study plan has been configured,
+when the user views the plan,
+then the system should display credits per semester and the total credits.
+
+##  HU 5: Create Course
+
+### TC-11: Successful course creation
+
+Given that the academic director accesses the course module,
+when they create a course with all required data,
+then the system should save it in the database.
+
+### TC-12: Missing course fields
+
+Given that the user attempts to create a course,
+when required fields are missing,
+then the system should display a validation error and not save the course.
+
+##  HU 16: Import Data from Excel
+
+### TC-13: Successful import
+
+Given that the user uploads a valid Excel file,
+when the system processes the file,
+then it should correctly import the data.
+
+### TC-14: Invalid file
+
+Given that the user uploads an invalid or corrupted file,
+when the system attempts to process it,
+then it should display an error message.
+
+##  HU 17: Manage Classrooms
+
+### TC-15: Create classroom
+
+Given that the academic director accesses the classroom module,
+when they register a new classroom with all required data,
+then the system should save it successfully.
+
+### TC-16: Capacity validation
+
+Given that a course is assigned to a classroom,
+when the number of students exceeds the classroom capacity,
+then the system should prevent the assignment.
+
+##  HU 18: Configure Semester Periods
+
+### TC-17: Create semester period
+
+Given that the academic director configures a semester period,
+when they enter valid dates,
+then the system should save the period correctly.
+
+### TC-18: Date validation
+
+Given that registration dates are defined in the system,
+when a student attempts to register outside the allowed period,
+then the system should block the action.
+***
+# Test Case Execution
+***
+## Test Case TC-US1-01 – Register with non-institutional email
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US1-01                              |
+| User Story       | US 1 – User Registration               |
+| Description      | Attempt to register with invalid email |
+| Preconditions    | User is not registered                 |
+| Steps            | 1. Go to register page <br> 2. Enter Gmail <br> 3. Submit |
+| Expected Result  | Error message is shown                 |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
+## Test Case TC-US1-02 – Register with valid UNIMINUTO email
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US1-02                                  |
+| User Story       | US 1 – User Registration                   |
+| Description      | Register using valid institutional email   |
+| Preconditions    | User is not registered                     |
+| Steps            | 1. Go to register <br> 2. Enter valid email <br> 3. Submit |
+| Expected Result  | User is successfully registered            |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
+## Test Case TC-US2-01 – Login with valid credentials
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US2-01                              |
+| User Story       | US 2 – User Login                      |
+| Description      | Login with valid email and password    |
+| Preconditions    | User is registered                     |
+| Steps            | 1. Go to login <br> 2. Enter credentials <br> 3. Submit |
+| Expected Result  | Redirect to dashboard                  |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
+## Test Case TC-US2-02 – Login with invalid password
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US2-02                              |
+| User Story       | US 2 – User Login                      |
+| Description      | Attempt login with wrong password      |
+| Preconditions    | User exists                            |
+| Steps            | 1. Enter wrong password <br> 2. Submit |
+| Expected Result  | Error message is shown                 |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
+## Test Case TC-US5-01 – Create course successfully
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US5-01                                  |
+| User Story       | US 5 – Create Course                       |
+| Description      | Create a course with valid data            |
+| Preconditions    | User is Academic Director                  |
+| Steps            | 1. Fill course form <br> 2. Submit         |
+| Expected Result  | Course is saved successfully               |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
+## Test Case TC-US16-01 – Import Excel file
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US16-01                                 |
+| User Story       | US 16 – Import Data                        |
+| Description      | Upload valid Excel file                    |
+| Preconditions    | File exists                                |
+| Steps            | 1. Upload file <br> 2. Submit              |
+| Expected Result  | Data is imported correctly                 |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
