@@ -1,6 +1,6 @@
 # Business Case
 
-#### Business Description
+### Business Description
 
 Our project was created based on a need we identified at Uniminuto when organizing and planning academic schedules. Although it may seem simple at first, it is actually a complex process because many factors must be considered at the same time, such as academic programs, courses, study plans, teachers, groups, and different conditions that can affect how a schedule is built. Because of this, the planning process often becomes slow, confusing, and prone to conflicts or poor distribution of classes.
 
@@ -8,15 +8,15 @@ From this situation, the idea emerged to develop a web application that helps im
 
 The main value of our proposal is that it does not focus only on displaying a finished schedule, but also on supporting its creation in a more efficient way. It considers real constraints of the academic environment and improves the visualization of information for students, teachers, and administrative staff. With this, we aim to improve organization, reduce conflicts, and make the entire process more practical, understandable, and comfortable for everyone.
 
-#### Mission
+### Mission
 
 Develop a web application that optimizes academic planning through the centralized management of programs, courses, teachers, and institutional constraints, allowing the automatic generation of conflict-free schedules. The system aims to support administrative staff and improve the experience of students and teachers by providing clear, organized, and accessible information.
 
-#### Vision
+### Vision
 
 To become an adaptable and efficient academic solution for schedule generation in higher education institutions, standing out for its automation capabilities, conflict reduction, and ease of use, with the goal of being implemented in different universities beyond Uniminuto.
 
-#### Market Research
+### Market Research
 
 Higher education institutions manage a large amount of academic information, including programs, courses, teachers, groups, classrooms, and schedules. This makes academic planning a complex process that requires strong organization. If not managed properly, it can lead to schedule conflicts, poor time distribution, and difficulties for both students and teachers.
 
@@ -26,7 +26,7 @@ Although there are existing academic platforms that allow users to view informat
 
 Our target market is the education sector, especially universities that need to improve their academic planning processes. Our application aims to add value by simplifying schedule management and improving the experience for students, teachers, and administrative staff.
 
-#### Market Segmentation
+### Market Segmentation
 
 Our application is mainly designed for the education sector, specifically for universities that need to improve how they manage their academic planning processes. In our case, the main focus is on Uniminuto, where we identified the need for a tool that helps plan and generate schedules in a more organized and efficient way.
 
@@ -34,7 +34,7 @@ Within this market, there are several key user groups. Students need clear and w
 
 In general, our market includes the entire academic community, especially students, teachers, and administrative staff, who all share the need for clearer, more organized, and more useful schedules within the institution.
 
-#### Target Customers
+### Target Customers
 
 Our target customers are mainly students, teachers, and administrative staff at Uniminuto, as they are the most affected by academic planning and schedule organization. Since Sprint 0, the system was designed to support different roles, each with a specific way of interacting with the platform.
 
@@ -44,7 +44,7 @@ Administrative staff and academic directors are key users, as they are responsib
 
 Overall, our target users are people who need a clear, useful, and easy-to-use tool to improve academic organization. The system aims to provide better-planned, conflict-free, and easy-to-access schedules for all user types.
 
-#### Product or Service Description
+### Product or Service Description
 
 Our project consists of developing a web application designed to support academic planning at Uniminuto, especially in the organization and generation of schedules for students and teachers. The main goal is to centralize important information such as programs, courses, teachers, groups, and constraints, allowing schedules to be created in a more organized and efficient way.
 
@@ -54,7 +54,7 @@ Additionally, the system is designed for different types of users, including stu
 
 Overall, the product provides a technological solution to a real institutional need, helping optimize schedule planning and improve the experience of all users involved.
 
-#### Value Proposition
+### Value Proposition
 
 Our value proposition is that the application not only displays schedules, but also helps create them in a more organized and useful way for the academic community at Uniminuto. The goal is to go beyond simply showing information and instead make the entire planning process easier and less complex.
 
