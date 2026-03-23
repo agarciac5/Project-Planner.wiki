@@ -220,6 +220,18 @@ then the system should block the action.
 | Expected Result  | User is successfully registered            |
 | Actual Result    | (Fill after execution)                     |
 | Status           | Pending / Pass / Fail                      |
+## Test Case TC-US1-03 – Register with correct assigned role
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US1-03                              |
+| User Story       | US 1 – User Registration               |
+| Description      | register with correct role |
+| Preconditions    | User is not registered                 |
+| Steps            | 1. Go to register page <br> 2. Assign role <br> 3. Submit |
+| Expected Result  | Role assigned succesfully                 |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
 ## Test Case TC-US2-01 – Login with valid credentials
 
 | Field            | Value                                  |
@@ -244,6 +256,66 @@ then the system should block the action.
 | Expected Result  | Error message is shown                 |
 | Actual Result    | (Fill after execution)                 |
 | Status           | Pending / Pass / Fail                  |
+## Test Case TC-US3-01 – Create An Academic Program
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US3-01                              |
+| User Story       | US 3 – Create Academic Program                     |
+| Description      | Create program with valid data     |
+| Preconditions    | User is Academic Director                             |
+| Steps            | 1. Fill form <br> 2. Submit |
+| Expected Result  | Program is created succesfully                |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
+## Test Case TC-US3-02 – Duplicate program code
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US3-02                              |
+| User Story       | US 3 – Create Academic Program                     |
+| Description      | Create program with duplicate code     |
+| Preconditions    | Program exists                            |
+| Steps            | 1. Enter duplicate code <br> 2. Submit |
+| Expected Result  | Error message               |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
+## Test Case TC-US3-03 – Duplicate program code
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US3-03                              |
+| User Story       | US 3 – Create Academic Program                     |
+| Description      | Create program with missing required fields     |
+| Preconditions    | User is Academic Director                            |
+| Steps            | 1. Don't fill form <br> 2. Submit |
+| Expected Result  | Error message               |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
+## Test Case TC-US4-01 – Assign courses to study plan
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US4-01                              |
+| User Story       | US 4 – Define Study Plan                   |
+| Description      | Assign courses to semesters     |
+| Preconditions    | Program exists                            |
+| Steps            | 1. Select program <br> 2. Add courses |
+| Expected Result  | Study plan saved               |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
+## Test Case TC-US4-02 – Assign courses to study plan
+
+| Field            | Value                                  |
+|------------------|----------------------------------------|
+| ID               | TC-US4-02                              |
+| User Story       | US 4 – Define Study Plan                   |
+| Description      | Save study plan without courses     |
+| Preconditions    | Program exists                            |
+| Steps            | 1. Do not add courses <br> 2. Save |
+| Expected Result  | Error message               |
+| Actual Result    | (Fill after execution)                 |
+| Status           | Pending / Pass / Fail                  |
 ## Test Case TC-US5-01 – Create course successfully
 
 | Field            | Value                                      |
@@ -256,6 +328,18 @@ then the system should block the action.
 | Expected Result  | Course is saved successfully               |
 | Actual Result    | (Fill after execution)                     |
 | Status           | Pending / Pass / Fail                      |
+## Test Case TC-US5-02 – Missing course fields
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US5-02                                  |
+| User Story       | US 5 – Create Course                       |
+| Description      | Create a course with invalid data            |
+| Preconditions    | User is Academic Director                  |
+| Steps            | 1. Fail to fill fields <br> 2. Submit         |
+| Expected Result  | Error message               |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
 ## Test Case TC-US16-01 – Import Excel file
 
 | Field            | Value                                      |
@@ -266,6 +350,66 @@ then the system should block the action.
 | Preconditions    | File exists                                |
 | Steps            | 1. Upload file <br> 2. Submit              |
 | Expected Result  | Data is imported correctly                 |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
+## Test Case TC-US16-02 – Import invalid Excel file
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US16-02                                 |
+| User Story       | US 16 – Import Data                        |
+| Description      | Upload invalid Excel file                    |
+| Preconditions    | File exists                                |
+| Steps            | 1. Upload file <br> 2. Submit              |
+| Expected Result  | Error message                 |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
+## Test Case TC-US17-01 – Create classrooms
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US17-01                                 |
+| User Story       | US 17 – Manage classrooms                        |
+| Description      | Create classroom                    |
+| Preconditions    | User is Academic Director                                |
+| Steps            | 1. Fill form <br> 2. Submit              |
+| Expected Result  | Classroom registred                |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
+## Test Case TC-US17-02 – Capacity validation
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US17-02                                 |
+| User Story       | US 17 – Manage classrooms                        |
+| Description      | validate the required students for a class                    |
+| Preconditions    | Course Assigned to a classroom                                |
+| Steps            | 1. Add students <br> 2. Capacity exceeds <br> 3. Prevent more students being added              |
+| Expected Result  | Classroom registred is full               |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
+## Test Case TC-US18-01 – Create semester periods
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US18-01                                 |
+| User Story       | US 18 – Configure Semester Periods         |
+| Description      | Director configures a semester period      |
+| Preconditions    | User is Academic Director             |
+| Steps            | 1. Enter valid dates <br> 2. Save             |
+| Expected Result  | Semester configured succesfully                |
+| Actual Result    | (Fill after execution)                     |
+| Status           | Pending / Pass / Fail                      |
+## Test Case TC-US18-02 – Date Validation
+
+| Field            | Value                                      |
+|------------------|--------------------------------------------|
+| ID               | TC-US18-02                                 |
+| User Story       | US 18 – Configure Semester Periods         |
+| Description      | Student attempts to register outside the allowed period      |
+| Preconditions    | User is Student             |
+| Steps            | 1. Registers outside allowed date <br> 2. Submit             |
+| Expected Result  | Error message                |
 | Actual Result    | (Fill after execution)                     |
 | Status           | Pending / Pass / Fail                      |
 
