@@ -268,3 +268,138 @@ then the system should block the action.
 | Expected Result  | Data is imported correctly                 |
 | Actual Result    | (Fill after execution)                     |
 | Status           | Pending / Pass / Fail                      |
+
+# Software Quality
+## Naming Conventions Compliance
+
+The project follows the **PEP 8** standard as a guideline for writing clean and consistent Python code.
+
+Most parts of the codebase comply with PEP 8, including:
+
+- Use of `snake_case` for variables and functions
+- Use of `PascalCase` for classes
+- Consistent file naming conventions
+- Structured Django application layout
+
+However, during static analysis with Flake8, some minor issues were identified:
+
+- Unused imports (F401)
+- Unused variables (F841)
+- Import position issues (E402)
+- Redefinitions (F811)
+
+These issues do not affect functionality but are being progressively corrected to improve code quality.
+
+---
+
+## Conclusion
+
+Although the project does not fully comply with PEP 8 in all cases, it follows the standard in most aspects, supported by tools such as Black and Flake8.
+
+This approach ensures a balance between development speed and code quality.
+***
+
+# Static Code Analysis
+
+## Tools Used
+
+- **Flake8**
+- **Black**
+
+---
+
+## Flake8
+
+Flake8 is used to detect:
+
+- Syntax errors
+- Unused imports
+- Style violations (PEP 8)
+- Complexity issues
+
+### Configuration
+
+We follow a semi-strict configuration:
+
+- Max line length: 88 characters
+- Ignore some warnings in migrations (auto-generated files)
+
+---
+
+## Black
+
+Black is used as a code formatter.
+
+### Features
+
+- Automatically formats code
+- Enforces consistent style
+- Reduces manual formatting effort
+
+### Configuration
+
+- Line length: 88 characters (default)
+- Applied to the entire project
+
+---
+
+## Justification
+
+We selected these tools because:
+
+- **Flake8** enforces coding standards and detects errors
+- **Black** automatically fixes formatting issues
+- Both are widely used in Python and Django projects
+- They improve code quality and team collaboration
+
+---
+
+## Benefits
+
+- Consistent code style across the team
+- Early detection of bugs
+- Cleaner and more readable code
+- Faster development process
+
+---
+# Git Branching Strategy
+
+## Strategy Used: Simplified Two-Branch Model
+
+The project uses a simplified branching strategy based on two main branches:
+
+- `main` → Stable and production-ready code
+- `development` → Integration and active development
+
+---
+
+## Workflow
+
+1. Developers make changes locally
+2. Changes are pushed to the `development` branch
+3. Pull Requests (PR) are created for review
+4. Changes are validated and merged into `development`
+5. Once stable, `development` is merged into `main`
+
+---
+
+## Pull Requests
+
+Pull Requests are used to:
+
+- Review code before merging
+- Ensure code quality
+- Maintain team collaboration
+
+---
+
+## Justification
+
+We selected this simplified strategy because:
+
+- The team is small
+- The project scope is manageable
+- It reduces complexity compared to full GitFlow
+- It allows faster development and integration
+
+---
