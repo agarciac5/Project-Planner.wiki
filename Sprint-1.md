@@ -336,7 +336,7 @@ then the system should block the action.
 | Preconditions    | User is Academic Director                  |
 | Steps            | 1. Fill course form <br> 2. Submit         |
 | Expected Result  | Course is saved successfully               |
-| Actual Result    | (Fill after execution)                     |
+| Actual Result    | Down from the chart                     |
 | Status           | Pending / Pass / Fail                      |
 ## Test Case TC-US5-02 – Missing course fields
 
@@ -348,7 +348,7 @@ then the system should block the action.
 | Preconditions    | User is Academic Director                  |
 | Steps            | 1. Fail to fill fields <br> 2. Submit         |
 | Expected Result  | Error message               |
-| Actual Result    |  (Fill after execution)                       |
+| Actual Result    |  Down from the chart                       |
 | Status           |  Pending / Pass / Fail                               |
 ## Test Case TC-US16-01 – Import Excel file
 
@@ -389,7 +389,7 @@ then the system should block the action.
 | Preconditions    | User is Academic Director                                |
 | Steps            | 1. Fill form <br> 2. Submit              |
 | Expected Result  | Classroom registred                |
-| Actual Result    | (Fill after execution)                     |
+| Actual Result    | Down from the chart                     |
 | Status           | Pending / Pass / Fail                      |
 ## Test Case TC-US17-02 – Capacity validation
 
@@ -401,7 +401,7 @@ then the system should block the action.
 | Preconditions    | Course Assigned to a classroom                                |
 | Steps            | 1. Add students <br> 2. Capacity exceeds <br> 3. Prevent more students being added              |
 | Expected Result  | Classroom registred is full               |
-| Actual Result    | (Fill after execution)                     |
+| Actual Result    | Down from the chart                     |
 | Status           | Pending / Pass / Fail                      |
 ## Test Case TC-US18-01 – Create semester periods
 
