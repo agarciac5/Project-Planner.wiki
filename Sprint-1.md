@@ -206,8 +206,10 @@ then the system should block the action.
 | Preconditions    | User is not registered                 |
 | Steps            | 1. Go to register page <br> 2. Enter Gmail <br> 3. Submit |
 | Expected Result  | Error message is shown                 |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
+| Actual Result    | Wrong "@" message appeared                 |
+| Status           | Pass                  |
+<img width="1902" height="908" alt="image" src="https://github.com/user-attachments/assets/325989ac-a3e2-4674-8123-5ab32fa99150" />
+
 ## Test Case TC-US1-02 – Register with valid UNIMINUTO email
 
 | Field            | Value                                      |
@@ -218,8 +220,10 @@ then the system should block the action.
 | Preconditions    | User is not registered                     |
 | Steps            | 1. Go to register <br> 2. Enter valid email <br> 3. Submit |
 | Expected Result  | User is successfully registered            |
-| Actual Result    | (Fill after execution)                     |
-| Status           | Pending / Pass / Fail                      |
+| Actual Result    | Account created succesfully                     |
+| Status           | Pass                    |
+<img width="1917" height="908" alt="image" src="https://github.com/user-attachments/assets/9a3a7868-ebfb-4d9b-95bf-da97166915d2" />
+
 ## Test Case TC-US1-03 – Register with correct assigned role
 
 | Field            | Value                                  |
@@ -228,10 +232,12 @@ then the system should block the action.
 | User Story       | US 1 – User Registration               |
 | Description      | register with correct role |
 | Preconditions    | User is not registered                 |
-| Steps            | 1. Go to register page <br> 2. Assign role <br> 3. Submit |
+| Steps            | 1. Go to register page <br> 2. Create Account <br> 3. Submit |
 | Expected Result  | Role assigned succesfully                 |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
+| Actual Result    | User was registered as student                 |
+| Status           | Pass               |
+<img width="1611" height="20" alt="image" src="https://github.com/user-attachments/assets/46f8b3a7-60b1-4a13-8a61-ebb11fca23c3" />
+
 ## Test Case TC-US2-01 – Login with valid credentials
 
 | Field            | Value                                  |
@@ -242,8 +248,10 @@ then the system should block the action.
 | Preconditions    | User is registered                     |
 | Steps            | 1. Go to login <br> 2. Enter credentials <br> 3. Submit |
 | Expected Result  | Redirect to dashboard                  |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
+| Actual Result    | The user war redirected to the dashboard succesfully                 |
+| Status           | Pass              |
+<img width="1898" height="912" alt="image" src="https://github.com/user-attachments/assets/0834ccf7-aa0c-4345-a717-066a0661d9f4" />
+
 ## Test Case TC-US2-02 – Login with invalid password
 
 | Field            | Value                                  |
@@ -254,8 +262,10 @@ then the system should block the action.
 | Preconditions    | User exists                            |
 | Steps            | 1. Enter wrong password <br> 2. Submit |
 | Expected Result  | Error message is shown                 |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
+| Actual Result    | Invalid credentials message appeared                 |
+| Status           | Pass                  |
+<img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/c9f90216-a961-461f-a247-2457918e9194" />
+
 ## Test Case TC-US3-01 – Create An Academic Program
 
 | Field            | Value                                  |
