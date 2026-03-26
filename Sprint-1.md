@@ -354,6 +354,8 @@ then the system should block the action.
 | Expected Result  | Error message               |
 | Actual Result    |  Down from the chart                       |
 | Status           |  Pending / Pass / Fail                               |
+<img width="1115" height="834" alt="image" src="https://github.com/user-attachments/assets/6e4260d4-683a-41e9-b8f0-c16b4dec6097" />
+
 ## Test Case TC-US16-01 – Import Excel file
 
 | Field            | Value                                      |
@@ -395,18 +397,23 @@ then the system should block the action.
 | Expected Result  | Classroom registred                |
 | Actual Result    | Down from the chart                     |
 | Status           | Pending / Pass / Fail                      |
-## Test Case TC-US17-02 – Capacity validation
+<img width="1193" height="624" alt="image" src="https://github.com/user-attachments/assets/b4cab0ba-19b2-4941-bf1d-abadc16f07fd" />
+<img width="1270" height="107" alt="image" src="https://github.com/user-attachments/assets/4d4f5cc2-5370-43c9-87f2-b312e186edb9" />
+
+## Test Case TC-US17-02 – Duplicate classroom code validation
 
 | Field            | Value                                      |
 |------------------|--------------------------------------------|
 | ID               | TC-US17-02                                 |
 | User Story       | US 17 – Manage classrooms                        |
-| Description      | validate the required students for a class                    |
-| Preconditions    | Course Assigned to a classroom                                |
-| Steps            | 1. Add students <br> 2. Capacity exceeds <br> 3. Prevent more students being added              |
-| Expected Result  | Classroom registred is full               |
+| Description      | Validate whether a classroom can be successfully created with a duplicate classroom code.                   |
+| Preconditions    | User is Academic Director                                |
+| Steps            | 1. Enter duplicate code <br> 2. Submit              |
+| Expected Result  | Error message               |
 | Actual Result    | Down from the chart                     |
 | Status           | Pending / Pass / Fail                      |
+<img width="1247" height="691" alt="image" src="https://github.com/user-attachments/assets/dbf82173-ad3d-42ac-b9bf-6c4f41f5207d" />
+
 ## Test Case TC-US18-01 – Create semester periods
 
 | Field            | Value                                      |
