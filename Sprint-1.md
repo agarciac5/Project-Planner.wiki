@@ -338,8 +338,8 @@ then the system should block the action.
 | Preconditions    | User is Academic Director                  |
 | Steps            | 1. Fail to fill fields <br> 2. Submit         |
 | Expected Result  | Error message               |
-| Actual Result    | (Fill after execution)                     |
-| Status           | Pending / Pass / Fail                      |
+| Actual Result    |  (Fill after execution)                       |
+| Status           |  Pending / Pass / Fail                               |
 ## Test Case TC-US16-01 – Import Excel file
 
 | Field            | Value                                      |
@@ -350,8 +350,11 @@ then the system should block the action.
 | Preconditions    | File exists                                |
 | Steps            | 1. Upload file <br> 2. Submit              |
 | Expected Result  | Data is imported correctly                 |
-| Actual Result    | (Fill after execution)                     |
-| Status           | Pending / Pass / Fail                      |
+| Actual Result    | Down from the chart                        |
+| Status           | Pass                                       |
+<img width="1338" height="545" alt="image" src="https://github.com/user-attachments/assets/6d1a8435-90d5-47d6-82d1-d7ce7a5c4a07" />
+
+
 ## Test Case TC-US16-02 – Import invalid Excel file
 
 | Field            | Value                                      |
@@ -362,8 +365,10 @@ then the system should block the action.
 | Preconditions    | File exists                                |
 | Steps            | 1. Upload file <br> 2. Submit              |
 | Expected Result  | Error message                 |
-| Actual Result    | (Fill after execution)                     |
-| Status           | Pending / Pass / Fail                      |
+| Actual Result    | Down from the chart                     |
+| Status           |  Pass                                   |
+<img width="1573" height="727" alt="image" src="https://github.com/user-attachments/assets/9cc12a11-5bf1-405f-99b3-075e47faee53" />
+
 ## Test Case TC-US17-01 – Create classrooms
 
 | Field            | Value                                      |
