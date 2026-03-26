@@ -338,6 +338,10 @@ then the system should block the action.
 | Expected Result  | Course is saved successfully               |
 | Actual Result    | Down from the chart                     |
 | Status           | Pending / Pass / Fail                      |
+<img width="1919" height="913" alt="test1" src="https://github.com/user-attachments/assets/022c21d6-83d5-41f8-a2dd-bcb074b97a91" />
+
+<img width="1248" height="140" alt="image" src="https://github.com/user-attachments/assets/7d5b6f3a-b84e-4299-916e-beeb31208dfb" />
+
 ## Test Case TC-US5-02 – Missing course fields
 
 | Field            | Value                                      |
