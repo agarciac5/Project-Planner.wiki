@@ -334,7 +334,7 @@ then the system should save it successfully.
 | Steps            | 1. Fill form <br> 2. Submit              |
 | Expected Result  | Classroom registred                |
 | Actual Result    | Down from the chart                     |
-| Status           | Pending / Pass / Fail                      |
+| Status           | Pass                     |
 <img width="1193" height="624" alt="image" src="https://github.com/user-attachments/assets/b4cab0ba-19b2-4941-bf1d-abadc16f07fd" />
 <img width="1270" height="107" alt="image" src="https://github.com/user-attachments/assets/4d4f5cc2-5370-43c9-87f2-b312e186edb9" />
 
@@ -349,7 +349,7 @@ then the system should save it successfully.
 | Steps            | 1. Enter duplicate code <br> 2. Submit              |
 | Expected Result  | Error message               |
 | Actual Result    | Down from the chart                     |
-| Status           | Pending / Pass / Fail                      |
+| Status           |  Pass                      |
 <img width="1247" height="691" alt="image" src="https://github.com/user-attachments/assets/dbf82173-ad3d-42ac-b9bf-6c4f41f5207d" />
 
 
