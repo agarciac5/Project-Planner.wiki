@@ -84,12 +84,6 @@ Given that the user is on the registration form,
 when they attempt to register with a non-institutional email,
 then the system should display an error and prevent the registration.
 
-### TC-3: Role assignment
-
-Given that the user completes the registration process,
-when they select a role (student, teacher, or staff),
-then the system should assign the corresponding permissions based on the selected role.
-
 ##  HU 2: User Login
 
 ### TC-4: Successful login
@@ -126,17 +120,11 @@ then the system should display a validation error and not save the program.
 
 ##  HU 4: Define Study Plan
 
-### TC-9: Course assignment
+### TC-9: Program already exists 
 
 Given that the academic director selects an existing program,
-when they assign courses to specific semesters,
-then the system should save the study plan correctly.
-
-### TC-10: Credits visualization
-
-Given that a study plan has been configured,
-when the user views the plan,
-then the system should display credits per semester and the total credits.
+when they try to save the created program,
+then the system should display a validation error.
 
 ##  HU 5: Create Course
 
@@ -174,25 +162,7 @@ Given that the academic director accesses the classroom module,
 when they register a new classroom with all required data,
 then the system should save it successfully.
 
-### TC-16: Capacity validation
 
-Given that a course is assigned to a classroom,
-when the number of students exceeds the classroom capacity,
-then the system should prevent the assignment.
-
-##  HU 18: Configure Semester Periods
-
-### TC-17: Create semester period
-
-Given that the academic director configures a semester period,
-when they enter valid dates,
-then the system should save the period correctly.
-
-### TC-18: Date validation
-
-Given that registration dates are defined in the system,
-when a student attempts to register outside the allowed period,
-then the system should block the action.
 ***
 # Test Case Execution
 ***
@@ -278,18 +248,8 @@ then the system should block the action.
 | Expected Result  | Program is created succesfully                |
 | Actual Result    | (Fill after execution)                 |
 | Status           | Pending / Pass / Fail                  |
-## Test Case TC-US3-02 – Duplicate program code
 
-| Field            | Value                                  |
-|------------------|----------------------------------------|
-| ID               | TC-US3-02                              |
-| User Story       | US 3 – Create Academic Program                     |
-| Description      | Create program with duplicate code     |
-| Preconditions    | Program exists                            |
-| Steps            | 1. Enter duplicate code <br> 2. Submit |
-| Expected Result  | Error message               |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
+                |
 ## Test Case TC-US3-03 – Duplicate program code
 
 | Field            | Value                                  |
@@ -302,30 +262,8 @@ then the system should block the action.
 | Expected Result  | Error message               |
 | Actual Result    | (Fill after execution)                 |
 | Status           | Pending / Pass / Fail                  |
-## Test Case TC-US4-01 – Assign courses to study plan
 
-| Field            | Value                                  |
-|------------------|----------------------------------------|
-| ID               | TC-US4-01                              |
-| User Story       | US 4 – Define Study Plan                   |
-| Description      | Assign courses to semesters     |
-| Preconditions    | Program exists                            |
-| Steps            | 1. Select program <br> 2. Add courses |
-| Expected Result  | Study plan saved               |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
-## Test Case TC-US4-02 – Assign courses to study plan
-
-| Field            | Value                                  |
-|------------------|----------------------------------------|
-| ID               | TC-US4-02                              |
-| User Story       | US 4 – Define Study Plan                   |
-| Description      | Save study plan without courses     |
-| Preconditions    | Program exists                            |
-| Steps            | 1. Do not add courses <br> 2. Save |
-| Expected Result  | Error message               |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
+  |
 ## Test Case TC-US5-01 – Create course successfully
 
 | Field            | Value                                      |
@@ -414,30 +352,8 @@ then the system should block the action.
 | Status           | Pending / Pass / Fail                      |
 <img width="1247" height="691" alt="image" src="https://github.com/user-attachments/assets/dbf82173-ad3d-42ac-b9bf-6c4f41f5207d" />
 
-## Test Case TC-US18-01 – Create semester periods
 
-| Field            | Value                                      |
-|------------------|--------------------------------------------|
-| ID               | TC-US18-01                                 |
-| User Story       | US 18 – Configure Semester Periods         |
-| Description      | Director configures a semester period      |
-| Preconditions    | User is Academic Director             |
-| Steps            | 1. Enter valid dates <br> 2. Save             |
-| Expected Result  | Semester configured succesfully                |
-| Actual Result    | (Fill after execution)                     |
-| Status           | Pending / Pass / Fail                      |
-## Test Case TC-US18-02 – Date Validation
 
-| Field            | Value                                      |
-|------------------|--------------------------------------------|
-| ID               | TC-US18-02                                 |
-| User Story       | US 18 – Configure Semester Periods         |
-| Description      | Student attempts to register outside the allowed period      |
-| Preconditions    | User is Student             |
-| Steps            | 1. Registers outside allowed date <br> 2. Submit             |
-| Expected Result  | Error message                |
-| Actual Result    | (Fill after execution)                     |
-| Status           | Pending / Pass / Fail                      |
 
 # Software Quality
 ## Naming Conventions Compliance
