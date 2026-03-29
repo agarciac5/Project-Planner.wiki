@@ -246,10 +246,11 @@ then the system should save it successfully.
 | Preconditions    | User is Academic Director                             |
 | Steps            | 1. Fill form <br> 2. Submit |
 | Expected Result  | Program is created succesfully                |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
+| Actual Result    | The program is created succesfully and stored in the BD                 |
+| Status           | Pass                  |
 
-                |
+                
+![](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/a762e0fbe55a0c52eca1fcad7b30d6914796f10e/media/movie/images/Crear%20Programa%20Con%20Par%C3%A1metros%20Correctos%20.jpeg)
 ## Test Case TC-US3-03 – Duplicate program code
 
 | Field            | Value                                  |
@@ -260,10 +261,11 @@ then the system should save it successfully.
 | Preconditions    | User is Academic Director                            |
 | Steps            | 1. Don't fill form <br> 2. Submit |
 | Expected Result  | Error message               |
-| Actual Result    | (Fill after execution)                 |
-| Status           | Pending / Pass / Fail                  |
+| Actual Result    |  Invalid credentials message appeared               |
+| Status           | Pass                  |
 
-  |
+  
+![](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/a762e0fbe55a0c52eca1fcad7b30d6914796f10e/media/movie/images/Crear%20Programa%20Con%20C%C3%B3digo%20Duplicado%20.jpeg)
 ## Test Case TC-US5-01 – Create course successfully
 
 | Field            | Value                                      |
