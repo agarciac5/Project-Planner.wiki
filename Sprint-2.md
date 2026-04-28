@@ -52,10 +52,4 @@ Found 29 test(s).
 OK
 ```
 
-## Current gaps
-
-- Role-based dashboards (`home`) still do not have direct automated coverage.
-- `profile`, `settings`, and `calendar` views are still uncovered.
-- The semester planner lifecycle views (`save`, `select`, `apply`, `revert`, `publish`, `delete`) still need direct view-level tests.
-- `access_support/urls.py` still contains duplicated route patterns for some academic management views, which is a code smell even though the current suite passes.
 
