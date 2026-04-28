@@ -25,7 +25,6 @@ Each covered feature includes at least:
 | Semester planning services | Service / Integration | Verifies semester plan generation, partial-plan handling, and assignment summaries. |
 | Student enrollment | Integration | Confirms enrollment requests are created once and kept in waiting state until scheduling is processed. |
 | Personal schedules | Integration | Verifies published student and teacher schedules, plus access restrictions when required profiles are missing. |
-| Generated schedule review | Integration | Confirms generated schedule detail pages render correctly and proposals can be approved by authorized roles. |
 
 ## Coverage
 
@@ -35,21 +34,13 @@ Each covered feature includes at least:
 | `academic_core` | 4 |
 | `teaching` | 2 |
 | `classrooms` | 2 |
-| `scheduling_enrollment` | 13 |
-| **Total** | **29** |
+| `scheduling_enrollment` | 11 |
+| **Total** | **27** |
 
 ## Execution
 
 ```powershell
 python manage.py test access_support.tests academic_core.tests teaching.tests classrooms.tests scheduling_enrollment.tests
-```
-
-## Result
-
-```text
-Found 29 test(s).
-.............................
+Found 27 test(s).
 OK
 ```
-
-
