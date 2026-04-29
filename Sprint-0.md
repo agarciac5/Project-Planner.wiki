@@ -338,3 +338,27 @@ The Web UI does not interact directly with internal logic. Instead, it consumes 
 <img width="1253" height="654" alt="image" src="https://github.com/user-attachments/assets/db290aac-d737-4ddc-9d4a-c818edac471b" />
 <img width="1254" height="666" alt="image" src="https://github.com/user-attachments/assets/7db14e36-12d4-4ac3-8156-1b69350c7980" />
 <img width="1271" height="656" alt="image" src="https://github.com/user-attachments/assets/e10a46ac-e915-4be4-91b4-ee904c85502d" />
+
+
+# Section 6: Evidences
+
+This section presents the evidence collected during the sprint to support the work completed by the team. The evidence includes screenshots, repository activity, test execution, project documentation, and any relevant artifacts related to the sprint deliverables.
+
+## Evidence Repository
+
+The evidence files are stored in the repository inside the `Evidences` folder.
+
+**Evidence folder:**  
+https://github.com/agarciac5/Project-Planner/tree/main/Evidences
+
+
+## Visual Evidence
+<img width="1139" height="747" alt="Captura de pantalla 2026-04-29 122808" src="https://github.com/user-attachments/assets/7861b2d1-b2ed-4371-b037-64e5f0b64cd2" />
+<img width="1145" height="749" alt="Captura de pantalla 2026-04-29 122831" src="https://github.com/user-attachments/assets/8e25c5fc-26a6-4673-a578-60490
+<img width="1133" height="684" alt="Captura de pantalla 2026-04-29 121524" src="https://github.com/user-attachments/assets/95e9540b-f6de-42a0-9af2-0b66e1e4ab64" />
+11ff2a8" />
+
+
+## Summary
+
+The evidence shown above supports the progress made during this sprint and helps demonstrate the implementation, validation, and documentation of the project work. These artifacts provide proof of the team's activities and serve as a reference for reviewing the sprint outcomes.
