@@ -147,15 +147,341 @@ After identifying and analyzing the risks associated with the project, response 
 These strategies aim to reduce the probability of risk occurrence or lessen their impact if they materialize. Each risk is also assigned a primary responsible party and a tracking evidence indicator.
 
 # Usability Testing Protocol
+**Project:** P_Planner – Academic Schedule Management System
+**Standard:** ISO 9241-11
+**Planning phase:** Sprint 2 | **Execution phase:** Sprint 3
 
-The usability testing protocol was planned following the ISO 9241-11 standard, which defines usability as the degree to which a system can be used by specific users to achieve specific goals with effectiveness, efficiency, and satisfaction in a specific context of use. The execution of all planned tests will take place during Sprint 3.
+---
 
+## 1. Main Objective
 
-A total of 21 tests were planned, one for each User Story developed in the project. Each test was designed to evaluate a specific system component from the perspective of the user who will interact with it, ensuring that the protocol covers all four user roles defined in the system: Academic Director, Teacher, Student, and Administrative Staff.
+Evaluate the usability of the P_Planner web application to ensure an effective, efficient, and satisfactory experience for all end users. The evaluation is structured around the three usability dimensions defined by ISO 9241-11: **effectiveness** (whether users complete tasks correctly), **efficiency** (time and effort required), and **satisfaction** (the user's subjective experience).
 
-For each test, the following elements were defined. First, the component to test and the test objective, which establishes what the test aims to validate in concrete terms. Second, the user task, written as a realistic, goal-oriented action that the participant must complete without prior guidance, reflecting a real-world usage scenario. Third, the participant profile, which describes the type of user expected to perform the test, including their role and relevant technical background. Fourth, the test environment, specifying the hardware (desktop or laptop computer), software (Windows 10/11, Chrome or Edge), and session setup conditions. Finally, the usability metrics, organized into three categories: effectiveness (whether the user completes the task correctly), efficiency (how long it takes and how many errors or steps are involved), and satisfaction (measured through a post-task Likert scale 1–5 and open-ended questions).
+A total of **21 tests** were planned, one per User Story, covering all four user roles defined in the system. Tests were planned during Sprint 2 and will be executed during Sprint 3.
 
-The tasks were written to be comprehensible and free of technical jargon, so that participants can focus on interacting with the system naturally rather than interpreting instructions. Each task is aligned with a specific hypothesis about the system's behavior, derived from design decisions made during the sprint. The measurable criteria — such as success rates, time targets, and satisfaction thresholds — were defined before execution to allow objective comparison of results once the tests are run in Sprint 3.
+---
+
+## 2. Methodology
+
+Tests will be conducted individually with one participant at a time. The moderator assigns tasks without providing guidance on how to complete them, observing natural interaction with the system. Sessions are recorded for later analysis and metrics are collected through direct observation, a stopwatch, and a SUS questionnaire at the end of each session.
+
+**Equipment and tools:**
+- Desktop or laptop computer per participant
+- Windows 10/11, Chrome or Edge (latest version)
+- Stopwatch or timer
+- Session recording software
+- Printed informed consent form
+- Printed SUS questionnaire
+
+---
+
+## 3. Test Logistics
+
+**Location:** Computer lab or administrative meeting room with stable internet connection.
+**Date:** To be defined during Sprint 3.
+**Duration:** 20–30 minutes per participant. 15 minutes of preparation before each session.
+
+**Roles and Responsibilities:**
+- **2 moderators:** Guide the session, deliver task instructions, take notes.
+- **1 observer:** Records errors, hesitations, and unexpected behaviors.
+- **Test participants:** Execute assigned tasks (see Section 4).
+
+---
+
+## 4. Participant Sample
+
+Tests are organized by the four user roles defined in P_Planner. At least one representative participant per role is required.
+
+| Role | Profile |
+|---|---|
+| Academic Director | Responsible for academic planning: programs, courses, teachers, schedules. Intermediate digital literacy. |
+| Teacher | University teacher who consults schedules and student rosters. Basic-to-intermediate digital literacy. |
+| Student | Undergraduate student in the enrollment period. Regular use of digital devices. |
+| Administrative Staff | Records and academic control staff. Regular use of management systems. |
+
+---
+
+## 5. Session Activity Flow
+
+1. Equipment setup and technical review.
+2. User contextualization: explanation of the study's purpose. Participants are informed that the **system** is being evaluated, not them.
+3. Signing of the informed consent form.
+4. Session execution: task assignment, observation, and metric recording.
+5. Post-task questions and SUS questionnaire.
+6. Thank you and closing.
+
+---
+
+## 6. Hypotheses, Tasks, and Questions
+
+---
+
+### Role: Academic Director
+
+---
+
+#### Hypothesis 1 · Program and Study Plan Setup (US 3, US 4, US 5)
+
+If the program and course creation forms use clear labels and validate duplicate codes in real time, the Academic Director will be able to create a program, define its study plan, and add courses without errors and in under 10 minutes.
+
+**Pre-task questions:**
+1. What information do you consider essential when registering a new academic program?
+2. How do you currently organize the courses and semesters of a study plan?
+
+**Task 1**
+
+*Scenario:* You need to register a new academic program and set up its structure in P_Planner.
+
+*Instruction:* Create an academic program named **"Systems Engineering"**, code **IS-001**, degree type **Professional**. Then define its study plan by adding at least 3 courses to the first semester, one of them marked as an English requirement. Finally, create the course **"Object-Oriented Programming"**, code **OOP-101**, 3 credits, in-person modality. Confirm everything appears correctly in the system.
+
+**Post-task questions:**
+1. Were all the required fields clear and understandable?
+2. Was it intuitive to mark a course as an English requirement?
+3. Did the system react as expected when you tried to save?
+
+**Evaluation Criteria:**
+- 4 out of 5 participants complete all three steps without assistance.
+- Task completed in under 10 minutes.
+- System correctly rejects duplicate program codes.
+- Total credits are calculated and displayed correctly.
+
+---
+
+#### Hypothesis 2 · Teacher Management and Schedule Assignment (US 6, US 8, US 9, US 10)
+
+If the teacher assignment module displays current workload clearly and the schedule configuration shows classroom availability in real time, the director will be able to assign a teacher and set a course schedule without generating conflicts.
+
+**Pre-task questions:**
+1. What information do you consult before assigning a teacher to a course?
+2. How do you currently verify that a classroom is available for a given time slot?
+
+**Task 2**
+
+*Scenario:* You need to assign a teacher to a course, configure their contract, register an extra activity, and set the course schedule.
+
+*Instruction:* Register teacher **María López's** contract as **Full-time**, minimum 16 and maximum 24 teaching hours per week. Add an extra activity: **"Curriculum Committee"**, administrative type, 4 hours per week, Fridays 2:00–4:00 p.m. Then assign teacher **Carlos Pérez** to the course **"Object-Oriented Programming"**, verify his workload, and assign the schedule: **Monday and Wednesday, 8:00–10:00 a.m., classroom Lab 201**. Verify availability before saving.
+
+**Post-task questions:**
+1. Was the workload information shown before the assignment clear?
+2. After adding the extra activity to María López, was it obvious that her available hours decreased?
+3. Was it intuitive to select days and times when setting the schedule?
+
+**Evaluation Criteria:**
+- 4 out of 5 participants complete all steps without assistance.
+- Teacher's available hours correctly decrease after adding the extra activity.
+- System warns about conflicts or overload before confirming assignment.
+- Schedule correctly associated with the course.
+
+---
+
+#### Hypothesis 3 · Semester Configuration and Time Blocks (US 18, US 20)
+
+If date fields are clearly labeled and the relationship between time blocks and course schedules is visible, the director will configure a full semester period and its time blocks in under 10 minutes without confusion between the semester start date and the enrollment opening date.
+
+**Pre-task questions:**
+1. What dates do you consider most important when opening a new academic semester?
+2. Do you currently define standard time slots for class scheduling?
+
+**Task 3**
+
+*Scenario:* The new semester is about to start and you need to configure it in the system.
+
+*Instruction:* Create semester period **2025-2**: start **July 28**, end **November 30**, enrollment opening **July 1**, enrollment deadline **July 25**. Then configure three standard time blocks: **Block 1: 7:00–9:00 a.m., Block 2: 9:00–11:00 a.m., Block 3: 2:00–4:00 p.m.** Verify the period is active and the blocks appear as options when assigning course schedules.
+
+**Post-task questions:**
+1. Was the difference between "semester start date" and "enrollment opening date" clear?
+2. After creating the time blocks, was it obvious how they would be used in course scheduling?
+
+**Evaluation Criteria:**
+- 4 out of 5 participants complete both configurations without assistance.
+- Task completed in under 10 minutes.
+- System prevents enrollment outside the configured period.
+- Time blocks appear as options when assigning course schedules.
+
+---
+
+#### Hypothesis 4 · Classroom Management and Data Import (US 17, US 16)
+
+If the classroom registration form is clear and the Excel import module provides an understandable result summary, the director will be able to register a classroom and import academic data without errors and in under 10 minutes total.
+
+**Pre-task questions:**
+1. What information do you consider essential when registering a classroom?
+2. Have you ever imported data from Excel into an academic system? What was that experience like?
+
+**Task 4**
+
+*Scenario:* You need to register a new classroom and load initial academic data into the system.
+
+*Instruction:* Register classroom **"Lab 201"** in Building A, capacity **30 students**, equipment: computers and projector. Then edit the capacity to **35 students**. Finally, import the provided file **"academic_data.xlsx"** and verify that the system shows a summary of the imported records.
+
+**Post-task questions:**
+1. Was the classroom form clear? Was the equipment list adequate?
+2. Was the import process straightforward? Did the result summary give you enough information?
+
+**Evaluation Criteria:**
+- Classroom created and edited correctly.
+- System validates that course enrollment does not exceed classroom capacity.
+- File imported without errors.
+- Import summary is understandable to the participant.
+
+---
+
+#### Hypothesis 5 · Automatic Schedule Generation (HU-21)
+
+If the automatic schedule generation module clearly explains the constraints applied (contract type, availability, extra activities), the director will be able to select and confirm a valid schedule option in under 6 minutes and will trust the system's output over manual assignment.
+
+**Pre-task questions:**
+1. How do you currently build teacher schedules — manually or with a tool?
+2. What constraints do you normally consider when assigning a teacher's weekly schedule?
+
+**Task 5**
+
+*Scenario:* You want the system to automatically generate a schedule proposal for a teacher.
+
+*Instruction:* Access the automatic schedule generation module. Select teacher **Carlos Pérez** (full-time contract, available Monday–Friday). Generate the schedule options and select the one that best fits the department's needs. Confirm the selection.
+
+**Post-task questions:**
+1. Did the system explain clearly why it generated those specific options?
+2. Would you use this feature regularly instead of assigning schedules manually?
+3. How confident did you feel about the generated results?
+
+**Evaluation Criteria:**
+- System generates at least one valid schedule option (target: 100%).
+- 4 out of 5 participants select and confirm an option without assistance.
+- Task completed in under 6 minutes.
+- Average confidence rating ≥ 4/5 on post-task Likert scale.
+
+---
+
+### Role: Teacher
+
+---
+
+#### Hypothesis 6 · Weekly Schedule and Student Roster (US 11, US 19)
+
+If the weekly calendar view is readable and student roster access is available directly from each course block, teachers will find their schedule and open the student list in under 2 minutes without assistance.
+
+**Pre-task questions:**
+1. How do you currently consult your class schedule each semester?
+2. What student information do you need at the start of a semester?
+
+**Task 6**
+
+*Scenario:* It is the first week of the semester and you want to review your schedule and your students.
+
+*Instruction:* Log in as a teacher and navigate to your schedule for the current week. Identify the course on **Monday morning** and access the list of enrolled students. Confirm you can see each student's **name, ID, email, and program**.
+
+**Post-task questions:**
+1. Was the weekly calendar easy to read and navigate?
+2. Was the information shown for each course in the calendar sufficient?
+3. Is the student information available enough to prepare your classes?
+
+**Evaluation Criteria:**
+- 4 out of 5 participants find the schedule and access the roster without assistance.
+- Task completed in under 2 minutes.
+- All 4 student fields (name, ID, email, program) are visible.
+- Calendar readability rated ≥ 4/5 on post-task Likert scale.
+
+---
+
+### Role: Student
+
+---
+
+#### Hypothesis 7 · Course Browsing and Enrollment (US 13, US 14)
+
+If the course catalog provides clear filters and the enrollment process communicates prerequisite warnings in plain language, students will complete their enrollment in under 4 minutes without abandoning the process due to confusion.
+
+**Pre-task questions:**
+1. How do you currently search for and enroll in courses each semester?
+2. What information do you consider essential before enrolling in a course?
+
+**Task 7**
+
+*Scenario:* The enrollment period for semester 2025-2 is open and you want to register for a course.
+
+*Instruction:* Search the catalog for semester **2025-2**. Filter by the code **OOP** and review the details of the course **"Object-Oriented Programming"**: schedule, teacher, and available spots. Then enroll in the course. If the system shows a prerequisite warning, read it and decide whether to continue.
+
+**Post-task questions:**
+1. Were the catalog filters sufficient to find what you were looking for?
+2. When the prerequisite warning appeared, was it clear what it meant and what your options were?
+3. Did the enrollment process feel simple and straightforward?
+
+**Evaluation Criteria:**
+- 4 out of 5 participants find the course and complete enrollment without assistance.
+- Task completed in under 4 minutes.
+- 4 out of 5 participants correctly interpret the prerequisite warning before deciding.
+
+---
+
+#### Hypothesis 8 · Study Plan Consultation (US 12)
+
+If the study plan is organized by semester with clear visual differentiation between completed, in-progress, and pending courses, students will identify their pending credits and missing courses in under 2 minutes without assistance.
+
+**Pre-task questions:**
+1. Do you know exactly how many credits you still need to complete your degree?
+2. How do you currently track your academic progress?
+
+**Task 8**
+
+*Scenario:* You want to review your academic progress and plan ahead.
+
+*Instruction:* Log in as a student and find your study plan. Identify **how many credits you still need to complete** your degree, and which courses are pending in **semester 4**.
+
+**Post-task questions:**
+1. Was the semester-by-semester organization of the study plan clear?
+2. Could you easily distinguish between completed, in-progress, and pending courses?
+
+**Evaluation Criteria:**
+- 4 out of 5 participants locate the study plan without assistance.
+- Task completed in under 2 minutes.
+- 4 out of 5 participants correctly identify pending credits and courses in semester 4.
+
+---
+
+### Role: Administrative Staff
+
+---
+
+#### Hypothesis 9 · Course Information Query (US 15)
+
+If the course query module provides filters by semester, program, and teacher, administrative staff will obtain complete course information in a single search in under 2 minutes.
+
+**Pre-task questions:**
+1. What information about courses do students and teachers most frequently ask you for?
+2. How do you currently look up that information?
+
+**Task 9**
+
+*Scenario:* A student calls asking for details about a specific course and you need to respond quickly.
+
+*Instruction:* Search for the course **"Object-Oriented Programming"** for semester **2025-2**. Find the number of enrolled students, the assigned teacher, the classroom, and whether there are available spots.
+
+**Post-task questions:**
+1. Were the available filters sufficient to find the information quickly?
+2. Was all the information you needed visible on a single screen?
+
+**Evaluation Criteria:**
+- 5 out of 5 participants obtain all required information.
+- Task completed in under 2 minutes.
+- No participant needs more than one search to find the course.
+
+---
+
+## 7. SUS Questionnaire (System Usability Scale)
+
+Administered to all participants after completing all assigned tasks. Participants rate each statement on a scale from **1 (Strongly disagree)** to **5 (Strongly agree)**:
+
+1. I would like to use this application frequently.
+2. I found the application unnecessarily complex. *(Reverse)*
+3. I thought the application was easy to use.
+4. I needed help from someone to use the application. *(Reverse)*
+5. The functions of the application were well integrated.
+6. I thought there was too much inconsistency in this application. *(Reverse)*
+7. I learned to use the application very quickly.
+8. I found the application cumbersome to use. *(Reverse)*
+9. I felt confident using the application.
+10. I needed to learn many new things before I could use this application. *(Reverse)*
 
 
 The complete set of planned tests, including all details for each User Story, is available in the following document: [Usability Testing Protocol](https://eafit-my.sharepoint.com/:x:/g/personal/daguisaoo_eafit_edu_co/IQAIjfECoBL8RoRFpVfe7UvfAcOUoD388W3JwjoD_rK8Zlg?e=G8aGUM)
