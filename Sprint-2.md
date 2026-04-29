@@ -147,7 +147,9 @@ After identifying and analyzing the risks associated with the project, response 
 These strategies aim to reduce the probability of risk occurrence or lessen their impact if they materialize. Each risk is also assigned a primary responsible party and a tracking evidence indicator.
 
 # Usability Testing Protocol
-**Project:** P_Planner – Academic Schedule Management System
+
+
+**Project:** Project-Planner: Academic Schedule Management System
 **Standard:** ISO 9241-11
 **Planning phase:** Sprint 2 | **Execution phase:** Sprint 3
 
