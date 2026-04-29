@@ -491,3 +491,24 @@ We selected this simplified strategy because:
 - It allows faster development and integration
 
 ---
+
+
+# Section 6: Evidences
+
+This section presents the evidence collected during the sprint to support the work completed by the team. The evidence includes screenshots, repository activity, test execution, project documentation, and any relevant artifacts related to the sprint deliverables.
+
+## Evidence Repository
+
+The evidence files are stored in the repository inside the `Evidences` folder.
+
+**Evidence folder:**  
+https://github.com/agarciac5/Project-Planner/tree/main/Evidences
+
+## Visual Evidence
+<img width="1160" height="737" alt="Captura de pantalla 2026-04-29 122947" src="https://github.com/user-attachments/assets/a69b3382-5a80-4b72-ab3b-5e53fa7168bf" />
+<img width="1145" height="738" alt="Captura de pantalla 2026-04-29 123007" src="https://github.com/user-attachments/assets/a8195c5f-5966-4946-a1ef-42a37d13d26c" />
+
+
+## Summary
+
+The evidence shown above supports the progress made during this sprint and helps demonstrate the implementation, validation, and documentation of the project work. These artifacts provide proof of the team's activities and serve as a reference for reviewing the sprint outcomes.
