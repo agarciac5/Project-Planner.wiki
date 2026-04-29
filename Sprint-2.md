@@ -44,3 +44,22 @@ python manage.py test access_support.tests academic_core.tests teaching.tests cl
 Found 27 test(s).
 OK
 ```
+
+# Section 6: Evidences
+
+This section presents the evidence collected during the sprint to support the work completed by the team. The evidence includes screenshots, repository activity, test execution, project documentation, and any relevant artifacts related to the sprint deliverables.
+
+## Evidence Repository
+
+The evidence files are stored in the repository inside the `Evidences` folder.
+
+**Evidence folder:**  
+https://github.com/agarciac5/Project-Planner/tree/main/Evidences
+
+## Visual Evidence
+<img width="1918" height="1078" alt="evidence20-03" src="https://github.com/user-attachments/assets/aba62cce-daf6-42df-a1e3-caa9672918bc" />
+
+
+## Summary
+
+The evidence shown above supports the progress made during this sprint and helps demonstrate the implementation, validation, and documentation of the project work. These artifacts provide proof of the team's activities and serve as a reference for reviewing the sprint outcomes.
