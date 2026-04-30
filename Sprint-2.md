@@ -157,7 +157,7 @@ These strategies aim to reduce the probability of risk occurrence or lessen thei
 
 ## 1. Main Objective
 
-Evaluate the usability of the P_Planner web application to ensure an effective, efficient, and satisfactory experience for all end users. The evaluation is structured around the three usability dimensions defined by ISO 9241-11: **effectiveness** (whether users complete tasks correctly), **efficiency** (time and effort required), and **satisfaction** (the user's subjective experience).
+Evaluate the usability of the Project Planner web application to ensure an effective, efficient, and satisfactory experience for all end users. The evaluation is structured around the three usability dimensions defined by ISO 9241-11: **effectiveness** (whether users complete tasks correctly), **efficiency** (time and effort required), and **satisfaction** (the user's subjective experience).
 
 A total of **21 tests** were planned, one per User Story, covering all four user roles defined in the system. Tests were planned during Sprint 2 and will be executed during Sprint 3.
 
