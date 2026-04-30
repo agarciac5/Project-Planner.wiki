@@ -192,7 +192,7 @@ Tests will be conducted individually with one participant at a time. The moderat
 
 ## 4. Participant Sample
 
-Tests are organized by the four user roles defined in P_Planner. At least one representative participant per role is required.
+Tests are organized by the four user roles defined in Project Planner. At least one representative participant per role is required.
 
 | Role | Profile |
 |---|---|
@@ -232,7 +232,7 @@ If the program and course creation forms use clear labels and validate duplicate
 
 **Task 1**
 
-*Scenario:* You need to register a new academic program and set up its structure in P_Planner.
+*Scenario:* You need to register a new academic program and set up its structure in Project Planner.
 
 *Instruction:* Create an academic program named **"Systems Engineering"**, code **IS-001**, degree type **Professional**. Then define its study plan by adding at least 3 courses to the first semester, one of them marked as an English requirement. Finally, create the course **"Object-Oriented Programming"**, code **OOP-101**, 3 credits, in-person modality. Confirm everything appears correctly in the system.
 
