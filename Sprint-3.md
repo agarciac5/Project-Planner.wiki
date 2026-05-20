@@ -1,234 +1,414 @@
-# Caso de Negocio
+# Business Case
+# Section 6: Project Viability
+
+## Analysis
+
+Based on the information developed during **Sprint 0, Sprint 1, Sprint 2 and Sprint 3**, the **Project Planner** proposal can be considered technically and operationally viable as an academic MVP. The project responds to a real problem at **UNIMINUTO**: academic scheduling requires the coordination of programs, study plans, courses, teachers, classrooms, students and institutional restrictions, which makes the manual process complex, slow and vulnerable to conflicts.
+
+The proposed solution is a web-based academic planning system that centralizes academic information and supports the automatic generation of conflict-free schedules. This directly addresses the main need identified in the business case: improving academic organization, reducing scheduling conflicts and giving better visibility to students, teachers, administrative staff and academic directors.
+
+From the technical perspective, the project is viable because the MVP has a clear and limited scope. The system focuses on the minimum value cycle:
+
+* Load and manage essential academic information.
+* Automatically generate schedules without conflicts.
+* Visualize schedules according to each user role.
+
+The MVP includes important functionalities such as:
+
+* User registration and login.
+* Role-based access control.
+* Management of academic programs.
+* Management of courses and study plans.
+* Teacher assignment.
+* Teacher contract and availability restrictions.
+* Classroom management.
+* Academic term configuration.
+* Excel data import.
+* Enrollment and waiting queue management.
+* Automatic schedule generation.
+* Schedule visualization for students, teachers and administrative users.
+
+The architecture also supports the feasibility of the project. The system is divided into functional components such as:
+
+* Access & Support.
+* Academic Core.
+* Teaching & Resources.
+* Scheduling & Enrollment.
+* Web UI.
+
+This structure helps reduce coupling between modules and makes the system easier to maintain, improve and scale. It also allows the scheduling logic to work with academic rules, teacher availability, classroom availability, time slots and enrollment conditions.
+
+From the operational perspective, the project has evidence of implementation and testing. In **Sprint 1**, the team documented and executed test cases related to user registration, login, academic program creation, Excel import and classroom management. Several of these tests were marked as successful, which shows that the basic flows of the system were already working.
+
+In **Sprint 2**, the team defined the financial structure of the project. The estimated pre-operation budget is **$55,100,000 COP**, including personnel, equipment, digital asset licenses, transportation, intellectual property registration and advertising.
+
+The monthly fixed operating cost is estimated at **$2,470,000 COP**, including cloud hosting, database, backups, monitoring, maintenance, support, training and administrative tracking.
+
+The project also identifies variable costs related to:
+
+* Processing and storage per active user.
+* Notifications and messages.
+* Additional support per institution.
+* Training for new administrative users.
+* Academic rule adjustments.
+* Bulk schedule generation per academic period.
+
+This financial analysis shows that the project has a realistic cost structure and that its operation can be estimated according to the number of users, institutions and academic processes involved.
+
+The risk analysis also supports the viability evaluation because the team identified the main technical, functional, data, security, testing, user acceptance and project management risks. These include:
+
+* Server or hosting service failure.
+* Loss or corruption of academic data.
+* Schedule generation with conflicts.
+* MVP development delays.
+* Low user acceptance.
+* Unauthorized access or security breaches.
+* Insufficient automated testing.
+* Changes in academic or administrative rules.
+* Poor quality of imported Excel data.
+* Low availability of stakeholders.
+
+For these risks, the project proposes mitigation strategies such as backups, availability monitoring, validation rules, role-based permissions, conflict testing, usability testing, backlog tracking and modular design. This shows that the project does not ignore its weaknesses, but instead defines actions to control them.
+
+Another important point is the execution of automated tests in **Sprint 2**. The system reported a total of **27 automated tests** distributed across modules such as access support, academic core, teaching, classrooms and scheduling/enrollment. The execution result was:
+
+> Found 27 test(s).  
+> OK
+
+This result supports the technical feasibility of the main functional flows and gives confidence that the system has a basic quality control process.
+
+In **Sprint 3**, the team executed usability tests based on the ISO 9241-11 standard. The results show that most of the evaluated tasks were completed successfully. The tested flows included:
+
+* Creation of academic programs, study plans and courses.
+* Teacher management and course assignment.
+* Course schedule configuration.
+* Automatic schedule generation.
+* Course information consultation.
+* Teacher schedule consultation.
+* Student course search and enrollment.
+* Study plan and academic progress consultation.
+
+The usability results were mostly positive. Several tasks were completed within the expected time and with good satisfaction ratings. The System Usability Scale result for the academic director and administrative staff was **90/100**, which is considered excellent.
+
+However, the project still has some important limitations that must be solved before real institutional deployment. The Sprint 3 evaluation found three critical issues:
+
+* A blocking bug in classroom management caused by `TemplateDoesNotExist` in `/classrooms/aulas/list/`.
+* The absence of a visible option to create or edit academic periods from the main interface.
+* Navigation difficulties between related modules, such as program to study plan, course to teacher and study plan to schedule.
+
+These findings do not make the project unviable, but they show that the system is not yet ready for production use. The project is viable as an academic MVP, but it requires corrections and improvements before being implemented in a real institutional environment.
+
+## Conclusion
+
+The **Project Planner** project is viable because it responds to a real academic need, has a clearly defined MVP, includes a coherent architecture, identifies operational and financial costs, manages risks and provides evidence of functional and usability validation.
+
+The cost-benefit relationship is positive because the system can generate value for UNIMINUTO by:
+
+* Reducing manual workload in academic scheduling.
+* Preventing schedule conflicts between courses, teachers, classrooms and time slots.
+* Centralizing academic information.
+* Improving visibility for students, teachers and administrative staff.
+* Supporting better decision-making for academic directors.
+* Making the enrollment and schedule consultation process clearer and more organized.
+
+Although the project requires an initial investment and monthly operating costs, these costs are justified by the operational benefits that the system can provide. The platform can reduce administrative effort, improve academic planning and lower the risk of errors in schedule generation.
 
 
+In conclusion, the business case is coherent with the viability and cost-benefit analysis. **Project Planner** has enough technical, operational and financial support to continue its development and move toward a pilot implementation. 
+---
 
+# Usability Testing
 
+# Execution of Usability Tests — Project Planner
+
+Standard: ISO 9241-11 | Execution Sprint: Sprint 3
 
 ---
 
-
-# Pruebas de Usabilidad
-
-# Ejecución de Pruebas de Usabilidad — Project Planner
-Estándar: ISO 9241-11 | Sprint de ejecución: Sprint 3
+## Role: Academic Director
 
 ---
 
-## Rol: Director Académico
+### H1 · Creation of Academic Program, Study Plan, and Courses
 
----
-
-### H1 · Creación de programa académico, plan de estudios y cursos
 User Stories: US 3, US 4, US 5
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó al participante crear el programa "Systems Engineering" (código IS-001), definir su plan de estudios con al menos 3 cursos en el primer semestre y registrar el curso "Object-Oriented Programming" (OOP-101, 3 créditos), conforme al protocolo.
-- ¿Se reclutó el participante correcto? Sí. El participante corresponde al perfil de Director Académico responsable de la planeación de programas y horarios, con alfabetización digital intermedia.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron las preguntas pre-tarea (información esencial para un programa, organización de cursos y semestres) y post-tarea (claridad de campos, intuición del marcado de requisito de inglés, reacción del sistema al guardar).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tiempo real: 3.36 min (objetivo: 10 min). Resultado: completada. Errores: ninguno. Solicitó ayuda: sí. Satisfacción: 5/5.
-- ¿Se hizo un correcto análisis? La tarea se completó dentro del tiempo objetivo sin errores funcionales. Sin embargo, el participante requirió asistencia durante la etapa de organización del plan de estudios, lo que indica que el flujo de navegación entre programa, plan y cursos no es suficientemente intuitivo. Se recomienda mejorar la jerarquía visual y los mensajes guía en esa sección.
+* Were all defined tasks applied? Yes. The participant was asked to create the program "Systems Engineering" with code IS-001, define its study plan with at least 3 courses in the first semester, and register the course "Object-Oriented Programming" with code OOP-101 and 3 credits, according to the protocol.
+
+* Was the correct participant recruited? Yes. The participant matched the Academic Director profile, responsible for program and schedule planning, with intermediate digital literacy.
+
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding essential information for an academic program, organization of courses and semesters, and post-task questions were applied regarding field clarity, intuitiveness of the English requirement mark, and the system reaction when saving.
+
+#### Result
+
+* Were the expected data collected? Yes. Real time: 3.36 min. Target: 10 min. Result: completed. Errors: none. Requested help: yes. Satisfaction: 5/5.
+
+* Was a proper analysis performed? The task was completed within the target time and without functional errors. However, the participant required assistance during the study plan organization stage, which indicates that the navigation flow between program, study plan, and courses is not intuitive enough. It is recommended to improve the visual hierarchy and guidance messages in this section.
 
 ---
 
-### H2 · Gestión de docentes y asignación a cursos
+### H2 · Teacher Management and Course Assignment
+
 User Stories: US 6, US 8, US 9, US 10
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó registrar el contrato de María López, agregar una actividad extra, asignar a Carlos Pérez al curso OOP y verificar carga y horario (lunes y miércoles 8:00–10:00 a.m., Lab 201), conforme al protocolo.
-- ¿Se reclutó el participante correcto? Sí. Perfil de Director Académico con responsabilidad sobre asignación docente y configuración de horarios.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron preguntas pre-tarea (consulta previa a asignación, verificación de disponibilidad de aula) y post-tarea (claridad de carga docente, impacto visible de actividad extra, intuición en selección de días y horas).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tiempo real: 3.05 min (objetivo: 10 min). Resultado: completada. Errores: ninguno. Solicitó ayuda: no. Satisfacción: 4/5.
-- ¿Se hizo un correcto análisis? Tarea completada de forma autónoma y dentro del tiempo objetivo. El participante tuvo dificultad inicial para entender cómo se relacionan las materias con los docentes dentro del sistema, lo que sugiere que la asociación entre módulos no es evidente desde la navegación principal. Se recomienda añadir indicadores visuales o accesos directos que conecten los módulos de docentes y cursos.
+* Were all defined tasks applied? Yes. The participant was asked to register María López's contract, add an extra activity, assign Carlos Pérez to the OOP course, and verify workload and schedule: Monday and Wednesday from 8:00 to 10:00 a.m., Lab 201, according to the protocol.
 
----
+* Was the correct participant recruited? Yes. The participant matched the Academic Director profile, responsible for teacher assignment and schedule configuration.
 
-### H2 (detalle) · US 6 — Asignación de docente a curso
-User Story: US 6 | Componente: módulo de asignación docente-curso
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding what should be checked before assigning a teacher and how classroom availability should be verified. Post-task questions were applied regarding clarity of teacher workload, visible impact of the extra activity, and intuitiveness when selecting days and hours.
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se indicó al participante asignar al docente "Carlos Pérez" al curso "Object-Oriented Programming", verificar la carga docente actual y revisar conflictos de horario antes de confirmar la asignación.
-- ¿Se reclutó el participante correcto? Sí. Director académico responsable de la planificación de horarios, con datos de prueba precargados en el sistema.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se observó si el participante leía las advertencias de carga antes de confirmar y se aplicó escala Likert sobre claridad de la información de carga docente y comprensibilidad de las advertencias del sistema.
+#### Result
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tarea completada satisfactoriamente. Efectividad: asignación guardada correctamente (objetivo: 100%). Satisfacción registrada mediante escala Likert (1–5) sobre claridad de información de carga docente.
-- ¿Se hizo un correcto análisis? El sistema presentó la información de carga y las validaciones requeridas. La tarea se completó dentro del tiempo objetivo (4 min). Se identificó que la relación entre módulos de materias y docentes no era inmediatamente obvia, pero el participante logró completar el flujo sin bloqueos.
+* Were the expected data collected? Yes. Real time: 3.05 min. Target: 10 min. Result: completed. Errors: none. Requested help: no. Satisfaction: 4/5.
+
+* Was a proper analysis performed? The task was completed autonomously and within the target time. The participant initially had difficulty understanding how subjects are related to teachers within the system, which suggests that the association between modules is not evident from the main navigation. It is recommended to add visual indicators or shortcuts connecting the teacher and course modules.
 
 ---
 
-### H2 (detalle) · US 7 — Creación automática de sección por demanda
-User Story: US 7 | Componente: módulo de listas de espera y gestión de secciones
+### H2 Detail · US 6 — Teacher Assignment to Course
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó al participante revisar los cursos con listas de espera activas, identificar el curso que activó la creación automática de una nueva sección y confirmar los detalles de esa sección.
-- ¿Se reclutó el participante correcto? Sí. Director académico monitoreando demanda durante el período de matrícula, con datos de prueba que incluían cursos con 5 o más estudiantes en lista de espera.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se observó si el participante necesitó orientación para encontrar la notificación y se aplicó escala Likert sobre claridad de la notificación y utilidad percibida de la creación automática de secciones.
+User Story: US 6 | Component: teacher-course assignment module
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tarea completada satisfactoriamente. Efectividad: el director identificó la notificación y confirmó la nueva sección (objetivo: 85%). Eficiencia dentro del tiempo objetivo (3 min). Satisfacción registrada mediante escala Likert.
-- ¿Se hizo un correcto análisis? La funcionalidad de creación automática de secciones fue identificada correctamente. Las notificaciones del sistema resultaron comprensibles para el participante. No se registraron bloqueos ni errores funcionales durante la ejecución.
+#### Protocol Execution
 
----
+* Were all defined tasks applied? Yes. The participant was instructed to assign teacher "Carlos Pérez" to the course "Object-Oriented Programming", verify the current teacher workload, and review schedule conflicts before confirming the assignment.
 
-### H2 (detalle) · US 8 — Configuración de horario de curso
-User Story: US 8 | Componente: módulo de asignación de horario a curso
+* Was the correct participant recruited? Yes. The participant was an Academic Director responsible for schedule planning, with test data preloaded in the system.
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó asignar horario al curso "Object-Oriented Programming" (lunes y miércoles 8:00–10:00 a.m., aula Lab 201) y verificar disponibilidad del aula antes de guardar.
-- ¿Se reclutó el participante correcto? Sí. Director académico a cargo de la planificación institucional de horarios, con datos de aulas y cursos precargados.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se registró si el participante intentó asignar el aula sin verificar disponibilidad primero y se aplicó escala Likert sobre facilidad de selección de días y horas y claridad de la vista de disponibilidad.
+* Were follow-up questions asked? Yes. It was observed whether the participant read the workload warnings before confirming, and a Likert scale was applied regarding the clarity of teacher workload information and the understandability of system warnings.
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tarea completada satisfactoriamente. Efectividad: horario asignado correctamente, disponibilidad validada por el sistema (objetivo: 100%). Eficiencia dentro del tiempo objetivo (5 min). Satisfacción registrada mediante escala Likert.
-- ¿Se hizo un correcto análisis? El módulo de asignación de horario funcionó correctamente. El sistema validó la disponibilidad del aula antes de confirmar. La selección de días y horas resultó comprensible para el participante. No se registraron errores ni solicitudes de ayuda durante esta subtarea.
+#### Result
+
+* Were the expected data collected? Yes. The task was completed successfully. Effectiveness: assignment saved correctly. Target: 100%. Satisfaction was recorded using a Likert scale from 1 to 5 regarding clarity of teacher workload information.
+
+* Was a proper analysis performed? The system displayed the required workload information and validations. The task was completed within the target time of 4 minutes. It was identified that the relationship between subject and teacher modules was not immediately obvious, but the participant was able to complete the flow without blockers.
 
 ---
 
-### H3 · Configuración de período semestral y bloques horarios
+### H2 Detail · US 7 — Automatic Section Creation Based on Demand
+
+User Story: US 7 | Component: waitlist and section management module
+
+#### Protocol Execution
+
+* Were all defined tasks applied? Yes. The participant was asked to review courses with active waitlists, identify the course that triggered the automatic creation of a new section, and confirm the details of that section.
+
+* Was the correct participant recruited? Yes. The participant was an Academic Director monitoring demand during the enrollment period, with test data that included courses with 5 or more students on the waitlist.
+
+* Were follow-up questions asked? Yes. It was observed whether the participant needed guidance to find the notification, and a Likert scale was applied regarding the clarity of the notification and the perceived usefulness of automatic section creation.
+
+#### Result
+
+* Were the expected data collected? Yes. The task was completed successfully. Effectiveness: the director identified the notification and confirmed the new section. Target: 85%. Efficiency was within the target time of 3 minutes. Satisfaction was recorded using a Likert scale.
+
+* Was a proper analysis performed? The automatic section creation functionality was correctly identified. The system notifications were understandable for the participant. No blockers or functional errors were recorded during execution.
+
+---
+
+### H2 Detail · US 8 — Course Schedule Configuration
+
+User Story: US 8 | Component: course schedule assignment module
+
+#### Protocol Execution
+
+* Were all defined tasks applied? Yes. The participant was asked to assign a schedule to the course "Object-Oriented Programming": Monday and Wednesday from 8:00 to 10:00 a.m., classroom Lab 201, and verify classroom availability before saving.
+
+* Was the correct participant recruited? Yes. The participant was an Academic Director in charge of institutional schedule planning, with classroom and course data preloaded.
+
+* Were follow-up questions asked? Yes. It was recorded whether the participant attempted to assign the classroom without checking availability first, and a Likert scale was applied regarding ease of selecting days and hours and clarity of the availability view.
+
+#### Result
+
+* Were the expected data collected? Yes. The task was completed successfully. Effectiveness: schedule assigned correctly and availability validated by the system. Target: 100%. Efficiency was within the target time of 5 minutes. Satisfaction was recorded using a Likert scale.
+
+* Was a proper analysis performed? The schedule assignment module worked correctly. The system validated classroom availability before confirmation. The selection of days and hours was understandable for the participant. No errors or help requests were recorded during this subtask.
+
+---
+
+### H3 · Semester Period and Time Block Configuration
+
 User Stories: US 18, US 20
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Parcialmente. Se solicitó crear el período 2025-2 con fechas de inicio, fin, apertura y cierre de matrícula, y configurar tres bloques horarios estándar. La tarea no pudo completarse en su totalidad porque la aplicación no disponía de una opción visible para crear o modificar períodos académicos desde la interfaz principal.
-- ¿Se reclutó el participante correcto? Sí. Perfil de Director Académico encargado de apertura de semestres.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron preguntas pre-tarea (fechas más importantes al abrir un semestre, definición de bloques estándar) y post-tarea (distinción entre fecha de inicio y fecha de apertura de matrícula, comprensión del uso de bloques en la asignación de horarios).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tiempo real: 3.52 min (objetivo: 10 min). Resultado: parcial. Errores: ninguno atribuible al usuario. Solicitó ayuda: sí. Satisfacción: 3/5.
-- ¿Se hizo un correcto análisis? La tarea quedó incompleta debido a una limitación de la implementación actual: el sistema no expone una opción visible para crear o editar períodos académicos desde el flujo principal. Este hallazgo constituye un gap entre las historias de usuario planificadas (US 18, US 20) y el estado actual del sistema, y debe ser tratado como un ítem de backlog de desarrollo con prioridad alta.
+* Were all defined tasks applied? Partially. The participant was asked to create the 2025-2 period with start date, end date, enrollment opening date, enrollment closing date, and to configure three standard time blocks. The task could not be fully completed because the application did not provide a visible option to create or modify academic periods from the main interface.
+
+* Was the correct participant recruited? Yes. The participant matched the Academic Director profile in charge of opening semesters.
+
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding the most important dates when opening a semester and the definition of standard time blocks. Post-task questions were applied regarding the distinction between the semester start date and the enrollment opening date, and the understanding of how blocks are used in schedule assignment.
+
+#### Result
+
+* Were the expected data collected? Yes. Real time: 3.52 min. Target: 10 min. Result: partial. Errors: none attributable to the user. Requested help: yes. Satisfaction: 3/5.
+
+* Was a proper analysis performed? The task remained incomplete due to a limitation of the current implementation: the system does not expose a visible option to create or edit academic periods from the main flow. This finding represents a gap between the planned user stories, US 18 and US 20, and the current state of the system. It should be treated as a high-priority development backlog item.
 
 ---
 
-### H4 · Registro de aula e importación de datos
+### H4 · Classroom Registration and Data Import
+
 User Stories: US 17, US 16
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Parcialmente. Se solicitó registrar el aula "Lab 201", editar su capacidad a 35 estudiantes e importar el archivo academic_data.xlsx. La tarea de gestión de aulas fue bloqueada por un error técnico del sistema antes de que el participante pudiera interactuar con el formulario.
-- ¿Se reclutó el participante correcto? Sí. Perfil de Director Académico con experiencia en sistemas de gestión académica.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron preguntas pre-tarea (información esencial de un aula, experiencia previa con importación desde Excel) y post-tarea (claridad del formulario, suficiencia del resumen de importación).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Parcialmente. Tiempo real: 1.53 min (incompleto por bloqueo). Resultado: parcial. Error registrado: TemplateDoesNotExist en /classrooms/aulas/list/. Solicitó ayuda: sí. Satisfacción: 2/5.
-- ¿Se hizo un correcto análisis? La tarea no pudo ejecutarse en condiciones normales debido a un bug de producción: la plantilla de listado de aulas no existe en el servidor. Este es el hallazgo de mayor severidad de todas las pruebas ejecutadas y debe reportarse al equipo de desarrollo como defecto bloqueante, independiente de cualquier observación de usabilidad. La satisfacción de 2/5 refleja la frustración del participante ante un error del sistema, no ante un problema de diseño de interfaz.
+* Were all defined tasks applied? Partially. The participant was asked to register classroom "Lab 201", edit its capacity to 35 students, and import the file academic_data.xlsx. The classroom management task was blocked by a technical system error before the participant could interact with the form.
+
+* Was the correct participant recruited? Yes. The participant matched the Academic Director profile with experience in academic management systems.
+
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding essential classroom information and previous experience with Excel imports. Post-task questions were applied regarding form clarity and sufficiency of the import summary.
+
+#### Result
+
+* Were the expected data collected? Partially. Real time: 1.53 min. Incomplete due to blocker. Result: partial. Registered error: TemplateDoesNotExist in /classrooms/aulas/list/. Requested help: yes. Satisfaction: 2/5.
+
+* Was a proper analysis performed? The task could not be executed under normal conditions due to a production bug: the classroom listing template does not exist on the server. This is the most severe finding among all executed tests and must be reported to the development team as a blocking defect, independently from any usability observation. The 2/5 satisfaction score reflects the participant's frustration with a system error, not with an interface design problem.
 
 ---
 
-### H5 · Generación automática de horarios
+### H5 · Automatic Schedule Generation
+
 User Story: HU-21
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó al participante acceder al módulo de generación automática, seleccionar al docente Carlos Pérez, generar opciones de horario y confirmar la más adecuada.
-- ¿Se reclutó el participante correcto? Sí. Perfil de Director Académico con rol de planeación de horarios.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron preguntas pre-tarea (método actual de construcción de horarios, restricciones habituales) y post-tarea (claridad de las restricciones aplicadas, disposición a usar la función regularmente, nivel de confianza en los resultados).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tiempo real: 2.92 min (objetivo: 6 min). Resultado: completada. Errores: ninguno. Solicitó ayuda: sí. Satisfacción: 5/5.
-- ¿Se hizo un correcto análisis? La tarea se completó dentro del tiempo objetivo con alta satisfacción. La principal dificultad fue la comprensión del sistema de puntaje y la lógica de organización del plan generado, lo que indica que el módulo requiere mayor documentación en pantalla o mensajes explicativos sobre cómo se priorizan las opciones. A pesar de solicitar ayuda, el participante valoró positivamente la funcionalidad, lo que sugiere alto potencial de adopción una vez mejorada la explicación del algoritmo.
+* Were all defined tasks applied? Yes. The participant was asked to access the automatic generation module, select teacher Carlos Pérez, generate schedule options, and confirm the most appropriate one.
+
+* Was the correct participant recruited? Yes. The participant matched the Academic Director profile with a schedule planning role.
+
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding the current method used to build schedules and common restrictions. Post-task questions were applied regarding clarity of the applied restrictions, willingness to use the function regularly, and level of confidence in the results.
+
+#### Result
+
+* Were the expected data collected? Yes. Real time: 2.92 min. Target: 6 min. Result: completed. Errors: none. Requested help: yes. Satisfaction: 5/5.
+
+* Was a proper analysis performed? The task was completed within the target time with high satisfaction. The main difficulty was understanding the scoring system and the logic behind the organization of the generated plan. This indicates that the module requires more on-screen documentation or explanatory messages about how options are prioritized. Although the participant requested help, they rated the functionality positively, which suggests high adoption potential once the algorithm explanation is improved.
 
 ---
 
-## Rol: Staff Administrativo
+## Role: Administrative Staff
 
 ---
 
-### H9 · Consulta de información de curso
+### H9 · Course Information Query
+
 User Story: US 15
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó buscar el curso "Object-Oriented Programming" para el semestre 2025-2 y obtener el número de estudiantes matriculados, docente asignado, aula y disponibilidad de cupos.
-- ¿Se reclutó el participante correcto? Sí. Perfil de personal administrativo de control académico, con uso habitual de sistemas de gestión.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron preguntas pre-tarea (información más solicitada por estudiantes y docentes, método actual de consulta) y post-tarea (suficiencia de los filtros disponibles, visibilidad de toda la información en una sola pantalla).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tiempo real: 0.84 min (objetivo: 2 min). Resultado: completada. Errores: ninguno. Solicitó ayuda: no. Satisfacción: 4/5.
-- ¿Se hizo un correcto análisis? Tarea completada de forma autónoma y muy por debajo del tiempo objetivo. El participante ya tenía familiaridad con la aplicación tras las pruebas anteriores del rol de Director, lo que puede haber favorecido el tiempo de respuesta. Se recomienda que en futuras sesiones el rol de Staff sea evaluado por un participante diferente al del Director para evitar efecto de aprendizaje. La satisfacción de 4/5 indica que el módulo de consulta es funcional y suficientemente claro.
+* Were all defined tasks applied? Yes. The participant was asked to search for the course "Object-Oriented Programming" for semester 2025-2 and obtain the number of enrolled students, assigned teacher, classroom, and seat availability.
+
+* Was the correct participant recruited? Yes. The participant matched the academic control administrative staff profile, with regular use of management systems.
+
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding the most frequently requested information by students and teachers, and the current query method. Post-task questions were applied regarding sufficiency of available filters and visibility of all information on a single screen.
+
+#### Result
+
+* Were the expected data collected? Yes. Real time: 0.84 min. Target: 2 min. Result: completed. Errors: none. Requested help: no. Satisfaction: 4/5.
+
+* Was a proper analysis performed? The task was completed autonomously and well below the target time. The participant was already familiar with the application after previous tests in the Academic Director role, which may have improved the response time. It is recommended that in future sessions, the Staff role be evaluated by a different participant than the Director in order to avoid a learning effect. The 4/5 satisfaction score indicates that the query module is functional and sufficiently clear.
 
 ---
 
-## Rol: Docente
+## Role: Teacher
 
 ---
 
-### H6 · Consulta de horario semanal y lista de estudiantes
+### H6 · Weekly Schedule and Student List Query
+
 User Stories: US 11, US 19
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó iniciar sesión como docente, navegar al horario de la semana actual, identificar el curso del lunes por la mañana y acceder a la lista de estudiantes matriculados, verificando nombre, código, correo y programa.
-- ¿Se reclutó el participante correcto? Sí. Perfil de docente universitario con consulta habitual de horarios y listas de estudiantes.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron preguntas pre-tarea (método actual de consulta de horario, información necesaria al inicio del semestre) y post-tarea (legibilidad del calendario semanal, suficiencia de la información del curso, utilidad de los datos del estudiante).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tarea completada satisfactoriamente. Todas las pruebas del rol docente se realizaron sin incidentes. Los cuatro campos del estudiante (nombre, código, correo, programa) estaban visibles en el sistema.
-- ¿Se hizo un correcto análisis? El flujo de consulta de horario y acceso a lista de estudiantes resultó funcional y comprensible para el participante. Las pruebas de este rol se ejecutaron en su totalidad sin bloqueos ni errores del sistema, cumpliendo con los criterios de efectividad y eficiencia definidos en el protocolo.
+* Were all defined tasks applied? Yes. The participant was asked to log in as a teacher, navigate to the current weekly schedule, identify the Monday morning course, and access the list of enrolled students, verifying name, code, email, and program.
+
+* Was the correct participant recruited? Yes. The participant matched the university teacher profile with regular consultation of schedules and student lists.
+
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding the current method for checking schedules and the information needed at the beginning of the semester. Post-task questions were applied regarding readability of the weekly calendar, sufficiency of course information, and usefulness of student data.
+
+#### Result
+
+* Were the expected data collected? Yes. The task was completed successfully. All tests for the teacher role were carried out without incidents. The four student fields, name, code, email, and program, were visible in the system.
+
+* Was a proper analysis performed? The schedule query flow and access to the student list were functional and understandable for the participant. The tests for this role were fully executed without blockers or system errors, meeting the effectiveness and efficiency criteria defined in the protocol.
 
 ---
 
-## Rol: Estudiante
+## Role: Student
 
 ---
 
-### H7 · Búsqueda de cursos y proceso de matrícula
+### H7 · Course Search and Enrollment Process
+
 User Stories: US 13, US 14
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó buscar el curso "Object-Oriented Programming" en el catálogo del semestre 2025-2 usando el filtro por código OOP, revisar detalles del curso y completar la matrícula, tomando una decisión ante el aviso de prerrequisito si este aparecía.
-- ¿Se reclutó el participante correcto? Sí. Perfil de estudiante universitario en período de matrícula, con uso habitual de dispositivos digitales.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron preguntas pre-tarea (método actual de búsqueda y matrícula, información relevante antes de inscribirse) y post-tarea (suficiencia de los filtros del catálogo, comprensión del aviso de prerrequisito, simplicidad percibida del proceso).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tarea completada satisfactoriamente. Todas las pruebas del rol estudiante se realizaron sin incidentes. El participante encontró el curso, interpretó correctamente el aviso de prerrequisito y completó la matrícula.
-- ¿Se hizo un correcto análisis? El catálogo de cursos y el proceso de matrícula resultaron funcionales. Los filtros de búsqueda permitieron localizar el curso sin dificultad. El aviso de prerrequisito fue comprensible para el participante, cumpliendo con el criterio de que al menos 4 de 5 participantes lo interpreten correctamente antes de decidir.
+* Were all defined tasks applied? Yes. The participant was asked to search for the course "Object-Oriented Programming" in the 2025-2 semester catalog using the OOP code filter, review the course details, and complete enrollment, making a decision if the prerequisite warning appeared.
+
+* Was the correct participant recruited? Yes. The participant matched the university student profile during the enrollment period, with regular use of digital devices.
+
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding the current search and enrollment method and relevant information before enrolling. Post-task questions were applied regarding sufficiency of catalog filters, understanding of the prerequisite warning, and perceived simplicity of the process.
+
+#### Result
+
+* Were the expected data collected? Yes. The task was completed successfully. All tests for the student role were carried out without incidents. The participant found the course, correctly interpreted the prerequisite warning, and completed enrollment.
+
+* Was a proper analysis performed? The course catalog and enrollment process were functional. The search filters allowed the participant to locate the course without difficulty. The prerequisite warning was understandable for the participant, meeting the criterion that at least 4 out of 5 participants correctly interpret it before deciding.
 
 ---
 
-### H8 · Consulta de plan de estudios y progreso académico
+### H8 · Study Plan and Academic Progress Query
+
 User Story: US 12
 
-#### Ejecución del protocolo
-- ¿Se aplicaron todas las tareas definidas? Sí. Se solicitó iniciar sesión como estudiante, ubicar el plan de estudios, identificar los créditos pendientes para completar la carrera y los cursos pendientes del semestre 4.
-- ¿Se reclutó el participante correcto? Sí. Perfil de estudiante de pregrado interesado en planificar su avance académico.
-- ¿Se formularon las preguntas de seguimiento? Sí. Se aplicaron preguntas pre-tarea (conocimiento de créditos pendientes, método actual de seguimiento académico) y post-tarea (claridad de la organización por semestre, distinción visual entre cursos completados, en curso y pendientes).
+#### Protocol Execution
 
-#### Resultado
-- ¿Se recopilaron los datos esperados? Sí. Tarea completada satisfactoriamente. Todas las pruebas del rol estudiante se realizaron sin incidentes. El participante localizó el plan de estudios e identificó correctamente los cursos y créditos pendientes.
-- ¿Se hizo un correcto análisis? La visualización del plan de estudios por semestre resultó comprensible. El participante pudo distinguir el estado de cada curso y calcular sus créditos pendientes, cumpliendo con los criterios de efectividad definidos en el protocolo. No se registraron bloqueos ni errores del sistema durante la ejecución de esta tarea.
+* Were all defined tasks applied? Yes. The participant was asked to log in as a student, locate the study plan, identify the pending credits required to complete the program, and identify the pending courses for semester 4.
+
+* Was the correct participant recruited? Yes. The participant matched the undergraduate student profile interested in planning academic progress.
+
+* Were follow-up questions asked? Yes. Pre-task questions were applied regarding knowledge of pending credits and the current method for academic tracking. Post-task questions were applied regarding clarity of organization by semester and the visual distinction between completed, in-progress, and pending courses.
+
+#### Result
+
+* Were the expected data collected? Yes. The task was completed successfully. All tests for the student role were carried out without incidents. The participant located the study plan and correctly identified pending courses and credits.
+
+* Was a proper analysis performed? The visualization of the study plan by semester was understandable. The participant was able to distinguish the status of each course and calculate pending credits, meeting the effectiveness criteria defined in the protocol. No blockers or system errors were recorded during the execution of this task.
 
 ---
 
-| ID | Rol | Tarea | Resultado | Tiempo real | Ayuda | Satisfacción |
+| ID | Role | Task | Result | Real Time | Help | Satisfaction |
 |---|---|---|---|---|---|---|
-| AD-01 | Director académico | Programa + plan de estudios + cursos | Completada | 3.36 min | Sí | 5/5 |
-| AD-02 | Director académico | Asignación docente + carga | Completada | 3.05 min | No | 4/5 |
-| AD-03 | Director académico | Período semestral + bloques horarios | Parcial | 3.52 min | Sí | 3/5 |
-| AD-04 | Director académico | Aula Lab 201 + importación Excel | Parcial (bug) | 1.53 min | Sí | 2/5 |
-| AD-05 | Director académico | Generación automática de horarios | Completada | 2.92 min | Sí | 5/5 |
-| AS-01 | Staff administrativo | Consulta curso OOP-101 (2025-2) | Completada | 0.84 min | No | 4/5 |
-| TC-01 | Docente | Horario semanal + lista de estudiantes | Completada | 1.47 min | No | 5/5 |
-| ST-01 | Estudiante | Búsqueda de cursos + matrícula | Completada | 2.83 min | No | 4/5 |
-| ST-02 | Estudiante | Plan de estudios + progreso académico | Completada | 1.65 min | No | 5/5 |
+| AD-01 | Academic Director | Program + study plan + courses | Completed | 3.36 min | Yes | 5/5 |
+| AD-02 | Academic Director | Teacher assignment + workload | Completed | 3.05 min | No | 4/5 |
+| AD-03 | Academic Director | Semester period + time blocks | Partial | 3.52 min | Yes | 3/5 |
+| AD-04 | Academic Director | Lab 201 classroom + Excel import | Partial, bug | 1.53 min | Yes | 2/5 |
+| AD-05 | Academic Director | Automatic schedule generation | Completed | 2.92 min | Yes | 5/5 |
+| AS-01 | Administrative Staff | OOP-101 course query, 2025-2 | Completed | 0.84 min | No | 4/5 |
+| TC-01 | Teacher | Weekly schedule + student list | Completed | 1.47 min | No | 5/5 |
+| ST-01 | Student | Course search + enrollment | Completed | 2.83 min | No | 4/5 |
+| ST-02 | Student | Study plan + academic progress | Completed | 1.65 min | No | 5/5 |
 
-SUS (Director académico / Staff administrativo): 90 / 100 — Excelente
+SUS for Academic Director / Administrative Staff: 90 / 100 — Excellent
 
-### Hallazgos críticos
+### Critical Findings
 
-1. Bug bloqueante (AD-04): TemplateDoesNotExist en /classrooms/aulas/list/ impide completamente la gestión de aulas. Requiere corrección inmediata por parte del equipo de desarrollo.
-2. Gap de implementación (AD-03): La creación y edición de períodos académicos no está disponible desde la interfaz principal. Las US 18 y US 20 deben revisarse en el backlog.
-3. Arquitectura de información (AD-01, AD-02, AD-05): Los flujos que conectan módulos (programa a plan, materia a docente, plan a horario) no son intuitivos. Se recomienda mejorar la navegación entre módulos relacionados y añadir mensajes guía contextuales.
-4. Efecto de aprendizaje entre roles (AS-01): El participante del rol Staff ejecutó sus pruebas después de las del Director con el mismo sistema, lo que pudo reducir artificialmente el tiempo de la tarea. En futuras sesiones se recomienda asignar participantes distintos por rol.
+1. Blocking bug AD-04: TemplateDoesNotExist in /classrooms/aulas/list/ completely prevents classroom management. It requires immediate correction by the development team.
 
+2. Implementation gap AD-03: The creation and editing of academic periods is not available from the main interface. US 18 and US 20 must be reviewed in the backlog.
 
+3. Information architecture AD-01, AD-02, AD-05: The flows that connect modules, such as program to study plan, subject to teacher, and study plan to schedule, are not intuitive. It is recommended to improve navigation between related modules and add contextual guidance messages.
 
---- 
-
-
-# Manual de Usuario
-
-
+4. Learning effect between roles AS-01: The Staff role participant executed the tests after the Director role using the same system, which may have artificially reduced the task time. In future sessions, it is recommended to assign different participants for each role.
 
 ---
 
+# User Manual
 
-# Pruebas Despliegue
+---
+
+# Deployment Tests
