@@ -198,8 +198,6 @@ User Story: US 12
 
 ---
 
-## Resultados Globales
-
 | ID | Rol | Tarea | Resultado | Tiempo real | Ayuda | Satisfacción |
 |---|---|---|---|---|---|---|
 | AD-01 | Director académico | Programa + plan de estudios + cursos | Completada | 3.36 min | Sí | 5/5 |
@@ -208,9 +206,9 @@ User Story: US 12
 | AD-04 | Director académico | Aula Lab 201 + importación Excel | Parcial (bug) | 1.53 min | Sí | 2/5 |
 | AD-05 | Director académico | Generación automática de horarios | Completada | 2.92 min | Sí | 5/5 |
 | AS-01 | Staff administrativo | Consulta curso OOP-101 (2025-2) | Completada | 0.84 min | No | 4/5 |
-| TC-01 | Docente | Horario semanal + lista de estudiantes | Completada | — | — | — |
-| ST-01 | Estudiante | Búsqueda de cursos + matrícula | Completada | — | — | — |
-| ST-02 | Estudiante | Plan de estudios + progreso académico | Completada | — | — | — |
+| TC-01 | Docente | Horario semanal + lista de estudiantes | Completada | 1.47 min | No | 5/5 |
+| ST-01 | Estudiante | Búsqueda de cursos + matrícula | Completada | 2.83 min | No | 4/5 |
+| ST-02 | Estudiante | Plan de estudios + progreso académico | Completada | 1.65 min | No | 5/5 |
 
 SUS (Director académico / Staff administrativo): 90 / 100 — Excelente
 
